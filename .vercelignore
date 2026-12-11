@@ -1,0 +1,10 @@
+# Files the Vercel CLI must not upload. On Vercel, settings come from the project's Environment Variables.
+.env
+.env.*
+!.env.example
+node_modules
+dist
+coverage
+server/probe-output
+*.log
+.DS_Store

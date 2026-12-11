@@ -1,0 +1,4311 @@
+{
+ "team": {
+  "id": "486",
+  "name_show": "Real Betis",
+  "country_code": "ES",
+  "short_name": "BET",
+  "manager_now": "Manuel Pellegrini",
+  "year_foundation": "1907",
+  "city": "Sevilla",
+  "chairman": "Ángel Haro",
+  "full_name": "Real Betis Balompié",
+  "yearly_budget": null,
+  "fans": null,
+  "sponsor": "Finetwork",
+  "sponsor_b": null,
+  "team_b": "Betis Deportivo",
+  "provider": "Hummel",
+  "training_facilities": "Ciudad Deportiva Luis del Sol",
+  "name": "España",
+  "int": "0",
+  "continent": "Europa",
+  "region": "Europa del Sur",
+  "shield": "https://t.resfu.com/img_data/escudos/medium/486.jpg?size=120x&lossy=1&v=28",
+  "category": {
+   "category_id": "1",
+   "category_logo": "primera",
+   "cat_name": "Primera División",
+   "year": "2023",
+   "current_round": "26",
+   "group_code": "1",
+   "total_teams": "20",
+   "legend": "",
+   "legendExtra": "1,2,3,4_cha|5_uefa|6_conf|18,19,20_desc",
+   "active_year": "2023",
+   "league_id": "67669",
+   "team_id": "6514932",
+   "logo": "https://t.resfu.com/media/img/league_logos/primera.png?size=120x",
+   "flag": "https://t.resfu.com/media/img/flags/st3/large/es.png?size=60x&lossy=1&v=28",
+   "rating": "92",
+   "status": "Jornada 26/38",
+   "season": "2022-2023"
+  },
+  "related_news": null,
+  "table": [
+   {
+    "pos": "3",
+    "teamId": "369",
+    "team": "Atlético",
+    "points": "48",
+    "wins": "14",
+    "draws": "6",
+    "losses": "5",
+    "gf": "39",
+    "ga": "19",
+    "round": "26",
+    "mark": 1,
+    "shield": "https://t.resfu.com/img_data/escudos/medium/369.jpg?size=120x&lossy=1&v=28"
+   },
+   {
+    "pos": "4",
+    "teamId": "2120",
+    "team": "R. Sociedad",
+    "points": "45",
+    "wins": "13",
+    "draws": "6",
+    "losses": "6",
+    "gf": "33",
+    "ga": "24",
+    "round": "26",
+    "mark": 1,
+    "shield": "https://t.resfu.com/img_data/escudos/medium/2120.jpg?size=120x&lossy=1&v=28"
+   },
+   {
+    "pos": "5",
+    "teamId": "486",
+    "team": "Real Betis",
+    "points": "42",
+    "wins": "12",
+    "draws": "6",
+    "losses": "7",
+    "gf": "33",
+    "ga": "26",
+    "round": "26",
+    "mark": 2,
+    "shield": "https://t.resfu.com/img_data/escudos/medium/486.jpg?size=120x&lossy=1&v=28"
+   },
+   {
+    "pos": "6",
+    "teamId": "2716",
+    "team": "Villarreal",
+    "points": "38",
+    "wins": "11",
+    "draws": "5",
+    "losses": "9",
+    "gf": "29",
+    "ga": "24",
+    "round": "26",
+    "mark": 3,
+    "shield": "https://t.resfu.com/img_data/escudos/medium/2716.jpg?size=120x&lossy=1&v=28"
+   },
+   {
+    "pos": "7",
+    "teamId": "2080",
+    "team": "Rayo Vallecano",
+    "points": "35",
+    "wins": "9",
+    "draws": "8",
+    "losses": "8",
+    "gf": "29",
+    "ga": "28",
+    "round": "26",
+    "shield": "https://t.resfu.com/img_data/escudos/medium/2080.jpg?size=120x&lossy=1&v=28"
+   }
+  ],
+  "table_progression": {
+   "current_round": "26",
+   "total_round": "38",
+   "min_range": 1,
+   "max_range": "20",
+   "progression": [
+    {
+     "round": "1",
+     "position": "2",
+     "mark": 1
+    },
+    {
+     "round": "2",
+     "position": "3",
+     "mark": 1
+    },
+    {
+     "round": "3",
+     "position": "2",
+     "mark": 1
+    },
+    {
+     "round": "4",
+     "position": "4",
+     "mark": 1
+    },
+    {
+     "round": "5",
+     "position": "3",
+     "mark": 1
+    },
+    {
+     "round": "6",
+     "position": "3",
+     "mark": 1
+    },
+    {
+     "round": "7",
+     "position": "4",
+     "mark": 1
+    },
+    {
+     "round": "8",
+     "position": "5",
+     "mark": 2
+    },
+    {
+     "round": "9",
+     "position": "4",
+     "mark": 1
+    },
+    {
+     "round": "10",
+     "position": "5",
+     "mark": 2
+    },
+    {
+     "round": "11",
+     "position": "5",
+     "mark": 2
+    },
+    {
+     "round": "12",
+     "position": "4",
+     "mark": 1
+    },
+    {
+     "round": "13",
+     "position": "4",
+     "mark": 1
+    },
+    {
+     "round": "14",
+     "position": "6",
+     "mark": 3
+    },
+    {
+     "round": "15",
+     "position": "6",
+     "mark": 3
+    },
+    {
+     "round": "16",
+     "position": "4",
+     "mark": 1
+    },
+    {
+     "round": "17",
+     "position": "6",
+     "mark": 3
+    },
+    {
+     "round": "18",
+     "position": "6",
+     "mark": 3
+    },
+    {
+     "round": "19",
+     "position": "6",
+     "mark": 3
+    },
+    {
+     "round": "20",
+     "position": "7"
+    },
+    {
+     "round": "21",
+     "position": "5",
+     "mark": 2
+    },
+    {
+     "round": "22",
+     "position": "5",
+     "mark": 2
+    },
+    {
+     "round": "23",
+     "position": "5",
+     "mark": 2
+    },
+    {
+     "round": "24",
+     "position": "5",
+     "mark": 2
+    },
+    {
+     "round": "25",
+     "position": "5",
+     "mark": 2
+    },
+    {
+     "round": "26",
+     "position": "5",
+     "mark": 2
+    },
+    {
+     "round": "27",
+     "position": 21
+    },
+    {
+     "round": "28",
+     "position": 21
+    },
+    {
+     "round": "29",
+     "position": 21
+    },
+    {
+     "round": "30",
+     "position": 21
+    },
+    {
+     "round": "31",
+     "position": 21
+    },
+    {
+     "round": "32",
+     "position": 21
+    },
+    {
+     "round": "33",
+     "position": 21
+    },
+    {
+     "round": "34",
+     "position": 21
+    },
+    {
+     "round": "35",
+     "position": 21
+    },
+    {
+     "round": "36",
+     "position": 21
+    },
+    {
+     "round": "37",
+     "position": 21
+    },
+    {
+     "round": "38",
+     "position": 21
+    }
+   ],
+   "legends": [
+    {
+     "group": "1",
+     "legend": [
+      {
+       "pos": 1,
+       "title": "Champions League"
+      },
+      {
+       "pos": 2,
+       "title": "Europa League"
+      },
+      {
+       "pos": 3,
+       "title": "Conference League"
+      },
+      {
+       "pos": 5,
+       "title": "Descenso"
+      }
+     ]
+    }
+   ]
+  },
+  "streak": [
+   {
+    "id": "49565",
+    "team1_name": "Almería",
+    "team2_name": "Real Betis",
+    "local_abbr": "ALM",
+    "visitor_abbr": "BET",
+    "r1": "2",
+    "r2": "3",
+    "shedule": "2023-02-11 16:15:00",
+    "date_utc": "2023-02-11 15:15:00",
+    "year": "2023",
+    "datateam1": "183",
+    "datateam2": "486",
+    "category": "La Liga",
+    "category_id": "1",
+    "playoff": "0",
+    "total_group": "1",
+    "round": "21",
+    "total_rounds": "38",
+    "has_penaltis": false,
+    "p1": "",
+    "p2": "",
+    "minute": "90",
+    "prorroga": "0",
+    "finished": "1",
+    "goal_diff": 1,
+    "show_difference_goals": true,
+    "streak": "w",
+    "place": "visitor",
+    "vs_id": "183",
+    "vs_name": "Almería",
+    "vs_shield": "https://t.resfu.com/img_data/escudos/medium/183.jpg?size=60x&lossy=1&v=28",
+    "competition_logo": "https://t.resfu.com/media/img/league_logos/primera.png?size=120x&lossy=1&v=28"
+   },
+   {
+    "id": "49594",
+    "team1_name": "Real Betis",
+    "team2_name": "Real Valladolid",
+    "local_abbr": "BET",
+    "visitor_abbr": "VAD",
+    "r1": "2",
+    "r2": "1",
+    "shedule": "2023-02-18 16:15:00",
+    "date_utc": "2023-02-18 15:15:00",
+    "year": "2023",
+    "datateam1": "486",
+    "datateam2": "2654",
+    "category": "La Liga",
+    "category_id": "1",
+    "playoff": "0",
+    "total_group": "1",
+    "round": "22",
+    "total_rounds": "38",
+    "has_penaltis": false,
+    "p1": "",
+    "p2": "",
+    "minute": "90",
+    "prorroga": "0",
+    "finished": "1",
+    "goal_diff": 1,
+    "show_difference_goals": true,
+    "streak": "w",
+    "place": "local",
+    "vs_id": "2654",
+    "vs_name": "Real Valladolid",
+    "vs_shield": "https://t.resfu.com/img_data/escudos/medium/2654.jpg?size=60x&lossy=1&v=28",
+    "competition_logo": "https://t.resfu.com/media/img/league_logos/primera.png?size=120x&lossy=1&v=28"
+   },
+   {
+    "id": "49627",
+    "team1_name": "Elche",
+    "team2_name": "Real Betis",
+    "local_abbr": "ELC",
+    "visitor_abbr": "BET",
+    "r1": "2",
+    "r2": "3",
+    "shedule": "2023-02-24 21:00:00",
+    "date_utc": "2023-02-24 20:00:00",
+    "year": "2023",
+    "datateam1": "975",
+    "datateam2": "486",
+    "category": "La Liga",
+    "category_id": "1",
+    "playoff": "0",
+    "total_group": "1",
+    "round": "23",
+    "total_rounds": "38",
+    "has_penaltis": false,
+    "p1": "",
+    "p2": "",
+    "minute": "90",
+    "prorroga": "0",
+    "finished": "1",
+    "goal_diff": 1,
+    "show_difference_goals": true,
+    "streak": "w",
+    "place": "visitor",
+    "vs_id": "975",
+    "vs_name": "Elche",
+    "vs_shield": "https://t.resfu.com/img_data/escudos/medium/975.jpg?size=60x&lossy=1&v=28",
+    "competition_logo": "https://t.resfu.com/media/img/league_logos/primera.png?size=120x&lossy=1&v=28"
+   },
+   {
+    "id": "49641",
+    "team1_name": "Real Betis",
+    "team2_name": "Real Madrid",
+    "local_abbr": "BET",
+    "visitor_abbr": "RMA",
+    "r1": "0",
+    "r2": "0",
+    "shedule": "2023-03-05 21:00:00",
+    "date_utc": "2023-03-05 20:00:00",
+    "year": "2023",
+    "datateam1": "486",
+    "datateam2": "2107",
+    "category": "La Liga",
+    "category_id": "1",
+    "playoff": "0",
+    "total_group": "1",
+    "round": "24",
+    "total_rounds": "38",
+    "has_penaltis": false,
+    "p1": "",
+    "p2": "",
+    "minute": "90",
+    "prorroga": "0",
+    "finished": "1",
+    "goal_diff": 0,
+    "show_difference_goals": true,
+    "streak": "d",
+    "place": "local",
+    "vs_id": "2107",
+    "vs_name": "Real Madrid",
+    "vs_shield": "https://t.resfu.com/img_data/escudos/medium/2107.jpg?size=60x&lossy=1&v=28",
+    "competition_logo": "https://t.resfu.com/media/img/league_logos/primera.png?size=120x&lossy=1&v=28"
+   },
+   {
+    "id": "749836",
+    "team1_name": "Man. Utd",
+    "team2_name": "Real Betis",
+    "local_abbr": "MUD",
+    "visitor_abbr": "BET",
+    "r1": "4",
+    "r2": "1",
+    "shedule": "2023-03-09 21:00:00",
+    "date_utc": "2023-03-09 20:00:00",
+    "year": "2023",
+    "datateam1": "1635",
+    "datateam2": "486",
+    "category": "Europa League",
+    "category_id": "117",
+    "playoff": "1",
+    "total_group": "8",
+    "round": "2",
+    "total_rounds": "5",
+    "has_penaltis": false,
+    "p1": "",
+    "p2": "",
+    "minute": "90",
+    "prorroga": "0",
+    "finished": "1",
+    "goal_diff": -3,
+    "show_difference_goals": true,
+    "streak": "l",
+    "place": "visitor",
+    "vs_id": "1635",
+    "vs_name": "Man. Utd",
+    "vs_shield": "https://t.resfu.com/img_data/escudos/medium/1635.jpg?size=60x&lossy=1&v=28",
+    "competition_logo": "https://t.resfu.com/media/img/league_logos/eleague.png?size=120x&lossy=1&v=28"
+   },
+   {
+    "id": "49597",
+    "team1_name": "Villarreal",
+    "team2_name": "Real Betis",
+    "local_abbr": "VIL",
+    "visitor_abbr": "BET",
+    "r1": "1",
+    "r2": "1",
+    "shedule": "2023-03-12 18:30:00",
+    "date_utc": "2023-03-12 17:30:00",
+    "year": "2023",
+    "datateam1": "2716",
+    "datateam2": "486",
+    "category": "La Liga",
+    "category_id": "1",
+    "playoff": "0",
+    "total_group": "1",
+    "round": "25",
+    "total_rounds": "38",
+    "has_penaltis": false,
+    "p1": "",
+    "p2": "",
+    "minute": "90",
+    "prorroga": "0",
+    "finished": "1",
+    "goal_diff": 0,
+    "show_difference_goals": true,
+    "streak": "d",
+    "place": "visitor",
+    "vs_id": "2716",
+    "vs_name": "Villarreal",
+    "vs_shield": "https://t.resfu.com/img_data/escudos/medium/2716.jpg?size=60x&lossy=1&v=28",
+    "competition_logo": "https://t.resfu.com/media/img/league_logos/primera.png?size=120x&lossy=1&v=28"
+   }
+  ],
+  "statistics_streak": {
+   "matches": [
+    {
+     "goals_deviation": -50,
+     "goals_conceded_deviation": 80
+    },
+    {
+     "goals_deviation": 30,
+     "goals_conceded_deviation": 70
+    },
+    {
+     "goals_deviation": 10,
+     "goals_conceded_deviation": 1
+    },
+    {
+     "goals_deviation": 1,
+     "goals_conceded_deviation": -40
+    },
+    {
+     "goals_deviation": 33,
+     "goals_conceded_deviation": -50
+    }
+   ]
+  },
+  "last_match": {
+   "id": "49597",
+   "l": "Villarreal",
+   "t": "La Liga. Jornada 25",
+   "v": "Real Betis",
+   "y": "2023",
+   "nh": false,
+   "utc": "2023-03-12 17:30:00",
+   "lid": "2716",
+   "vid": "486",
+   "ls": "https://t.resfu.com/img_data/escudos/medium/2716.jpg?size=60x&lossy=1&v=28",
+   "vs": "https://t.resfu.com/img_data/escudos/medium/486.jpg?size=60x&lossy=1&v=28",
+   "td": 1,
+   "s": 1,
+   "r": "1 - 1",
+   "w": null
+  },
+  "next_match": {
+   "id": "749837",
+   "l": "Real Betis",
+   "t": "Europa League. Octavos",
+   "v": "Man. Utd",
+   "y": "2023",
+   "nh": false,
+   "utc": "2023-03-16 17:45:00",
+   "lid": "486",
+   "vid": "1635",
+   "ls": "https://t.resfu.com/img_data/escudos/medium/486.jpg?size=60x&lossy=1&v=28",
+   "vs": "https://t.resfu.com/img_data/escudos/medium/1635.jpg?size=60x&lossy=1&v=28",
+   "td": 1,
+   "s": -1,
+   "w": null
+  },
+  "players_status": [
+   {
+    "player_id": "23384",
+    "nick": "Joaquín",
+    "name": "Joaquín",
+    "last_name": "Sánchez Rodríguez",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/23384.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "23384",
+    "nick": "Joaquín",
+    "name": "Joaquín",
+    "last_name": "Sánchez Rodríguez",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/23384.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2018",
+     "category_id": "241",
+     "category_name": "División Belga 2",
+     "logo": "https://t.resfu.com/media/img/league_logos/belgium.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "23581",
+    "nick": "A. Guardado",
+    "name": "José Andrés",
+    "last_name": "Guardado Hernández",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/23581.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "23581",
+    "nick": "A. Guardado",
+    "name": "José Andrés",
+    "last_name": "Guardado Hernández",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/23581.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "23581",
+    "nick": "A. Guardado",
+    "name": "José Andrés",
+    "last_name": "Guardado Hernández",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/23581.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2018",
+     "category_id": "241",
+     "category_name": "División Belga 2",
+     "logo": "https://t.resfu.com/media/img/league_logos/belgium.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "36167",
+    "nick": "S. Canales",
+    "name": "Sergio",
+    "last_name": "Canales Madrazo",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/36167.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "36167",
+    "nick": "S. Canales",
+    "name": "Sergio",
+    "last_name": "Canales Madrazo",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/36167.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "36167",
+    "nick": "S. Canales",
+    "name": "Sergio",
+    "last_name": "Canales Madrazo",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/36167.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "36167",
+    "nick": "S. Canales",
+    "name": "Sergio",
+    "last_name": "Canales Madrazo",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/36167.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "41104",
+    "nick": "M. Montoya",
+    "name": "Martín",
+    "last_name": "Montoya Torralbo",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/41104.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2021",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "41104",
+    "nick": "M. Montoya",
+    "name": "Martín",
+    "last_name": "Montoya Torralbo",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/41104.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "41104",
+    "nick": "M. Montoya",
+    "name": "Martín",
+    "last_name": "Montoya Torralbo",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/41104.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2018",
+     "category_id": "241",
+     "category_name": "División Belga 2",
+     "logo": "https://t.resfu.com/media/img/league_logos/belgium.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43629",
+    "nick": "Juanmi",
+    "name": "Juan Miguel",
+    "last_name": "Jiménez López",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43629.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43629",
+    "nick": "Juanmi",
+    "name": "Juan Miguel",
+    "last_name": "Jiménez López",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43629.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43629",
+    "nick": "Juanmi",
+    "name": "Juan Miguel",
+    "last_name": "Jiménez López",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43629.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43629",
+    "nick": "Juanmi",
+    "name": "Juan Miguel",
+    "last_name": "Jiménez López",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43629.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43629",
+    "nick": "Juanmi",
+    "name": "Juan Miguel",
+    "last_name": "Jiménez López",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43629.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43629",
+    "nick": "Juanmi",
+    "name": "Juan Miguel",
+    "last_name": "Jiménez López",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43629.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43642",
+    "nick": "V. Ruiz",
+    "name": "Víctor",
+    "last_name": "Ruiz Torre",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43642.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2015",
+     "category_id": "12",
+     "category_name": "Liga Belga",
+     "logo": "https://t.resfu.com/media/img/league_logos/liga_belga.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43642",
+    "nick": "V. Ruiz",
+    "name": "Víctor",
+    "last_name": "Ruiz Torre",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43642.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2016",
+     "category_id": "240",
+     "category_name": "Segunda División Bélgica",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_belgica.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43642",
+    "nick": "V. Ruiz",
+    "name": "Víctor",
+    "last_name": "Ruiz Torre",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43642.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2021",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43642",
+    "nick": "V. Ruiz",
+    "name": "Víctor",
+    "last_name": "Ruiz Torre",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43642.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43642",
+    "nick": "V. Ruiz",
+    "name": "Víctor",
+    "last_name": "Ruiz Torre",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43642.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43642",
+    "nick": "V. Ruiz",
+    "name": "Víctor",
+    "last_name": "Ruiz Torre",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43642.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43642",
+    "nick": "V. Ruiz",
+    "name": "Víctor",
+    "last_name": "Ruiz Torre",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43642.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43642",
+    "nick": "V. Ruiz",
+    "name": "Víctor",
+    "last_name": "Ruiz Torre",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43642.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43642",
+    "nick": "V. Ruiz",
+    "name": "Víctor",
+    "last_name": "Ruiz Torre",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43642.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2018",
+     "category_id": "241",
+     "category_name": "División Belga 2",
+     "logo": "https://t.resfu.com/media/img/league_logos/belgium.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "43642",
+    "nick": "V. Ruiz",
+    "name": "Víctor",
+    "last_name": "Ruiz Torre",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/43642.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2018",
+     "category_id": "241",
+     "category_name": "División Belga 2",
+     "logo": "https://t.resfu.com/media/img/league_logos/belgium.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "48594",
+    "nick": "Willian José",
+    "name": "Willian José",
+    "last_name": "Da Silva",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/48594.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "48594",
+    "nick": "Willian José",
+    "name": "Willian José",
+    "last_name": "Da Silva",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/48594.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2016",
+     "category_id": "240",
+     "category_name": "Segunda División Bélgica",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_belgica.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2021",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "79913",
+    "nick": "G. Pezzella",
+    "name": "Germán Alejandro",
+    "last_name": "Pezzella",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2018",
+     "category_id": "241",
+     "category_name": "División Belga 2",
+     "logo": "https://t.resfu.com/media/img/league_logos/belgium.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2015",
+     "category_id": "12",
+     "category_name": "Liga Belga",
+     "logo": "https://t.resfu.com/media/img/league_logos/liga_belga.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2015",
+     "category_id": "12",
+     "category_name": "Liga Belga",
+     "logo": "https://t.resfu.com/media/img/league_logos/liga_belga.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2016",
+     "category_id": "240",
+     "category_name": "Segunda División Bélgica",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_belgica.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "5",
+     "suspension_name": "Razones disciplinarias",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2021",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "108556",
+    "nick": "W. Carvalho",
+    "name": "William",
+    "last_name": "Silva De Carvalho",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "130540",
+    "nick": "Ayoze",
+    "name": "Ayoze",
+    "last_name": "Pérez Gutiérrez",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/130540.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "130540",
+    "nick": "Ayoze",
+    "name": "Ayoze",
+    "last_name": "Pérez Gutiérrez",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/130540.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "130540",
+    "nick": "Ayoze",
+    "name": "Ayoze",
+    "last_name": "Pérez Gutiérrez",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/130540.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "162561",
+    "nick": "Borja Iglesias",
+    "name": "Borja",
+    "last_name": "Iglesias Quintás",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/162561.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "162561",
+    "nick": "Borja Iglesias",
+    "name": "Borja",
+    "last_name": "Iglesias Quintás",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/162561.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "162561",
+    "nick": "Borja Iglesias",
+    "name": "Borja",
+    "last_name": "Iglesias Quintás",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/162561.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2019",
+     "category_id": "13",
+     "category_name": "Superliga Danesa",
+     "logo": "https://t.resfu.com/media/img/league_logos/superliga_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "171314",
+    "nick": "Edgar González",
+    "name": "Edgar",
+    "last_name": "González Estrada",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/171314.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "171314",
+    "nick": "Edgar González",
+    "name": "Edgar",
+    "last_name": "González Estrada",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/171314.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "171314",
+    "nick": "Edgar González",
+    "name": "Edgar",
+    "last_name": "González Estrada",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/171314.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "171314",
+    "nick": "Edgar González",
+    "name": "Edgar",
+    "last_name": "González Estrada",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/171314.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "171314",
+    "nick": "Edgar González",
+    "name": "Edgar",
+    "last_name": "González Estrada",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/171314.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2021",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "182502",
+    "nick": "Y. Sabaly",
+    "name": "Youssouf",
+    "last_name": "Sabaly",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/182502.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "5",
+     "suspension_name": "Razones disciplinarias",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2015",
+     "category_id": "12",
+     "category_name": "Liga Belga",
+     "logo": "https://t.resfu.com/media/img/league_logos/liga_belga.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "182502",
+    "nick": "Y. Sabaly",
+    "name": "Youssouf",
+    "last_name": "Sabaly",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/182502.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "5",
+     "suspension_name": "Razones disciplinarias",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2015",
+     "category_id": "12",
+     "category_name": "Liga Belga",
+     "logo": "https://t.resfu.com/media/img/league_logos/liga_belga.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": {
+     "injured_start": "2023-02-28",
+     "injured_end": "0000-00-00",
+     "injured_type": "76",
+     "injured_name": "Rotura del ligamento cruzado",
+     "injured_return": "Early September 2023"
+    },
+    "suspension": null
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    }
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    }
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2021",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "186470",
+    "nick": "N. Fekir",
+    "name": "Nabil",
+    "last_name": "Fekir",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2021",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "239901",
+    "nick": "G. Rodriguez",
+    "name": "Guido",
+    "last_name": "Rodríguez",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/239901.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "239901",
+    "nick": "G. Rodriguez",
+    "name": "Guido",
+    "last_name": "Rodríguez",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/239901.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "239901",
+    "nick": "G. Rodriguez",
+    "name": "Guido",
+    "last_name": "Rodríguez",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/239901.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "239901",
+    "nick": "G. Rodriguez",
+    "name": "Guido",
+    "last_name": "Rodríguez",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/239901.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "239901",
+    "nick": "G. Rodriguez",
+    "name": "Guido",
+    "last_name": "Rodríguez",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/239901.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2021",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "239901",
+    "nick": "G. Rodriguez",
+    "name": "Guido",
+    "last_name": "Rodríguez",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/239901.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2017"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "239901",
+    "nick": "G. Rodriguez",
+    "name": "Guido",
+    "last_name": "Rodríguez",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/239901.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2018",
+     "category_id": "241",
+     "category_name": "División Belga 2",
+     "logo": "https://t.resfu.com/media/img/league_logos/belgium.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "311763",
+    "nick": "A. Ruibal",
+    "name": "Aitor",
+    "last_name": "Ruibal García",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/311763.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "318100",
+    "nick": "Luiz Felipe",
+    "name": "Luiz Felipe",
+    "last_name": "Ramos Marchi",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/318100.jpg?size=180x&lossy=1&v=28",
+    "injured": {
+     "injured_start": "2023-03-11",
+     "injured_end": "0000-00-00",
+     "injured_type": "42",
+     "injured_name": false,
+     "injured_return": "Early April 2023"
+    },
+    "suspension": null
+   },
+   {
+    "player_id": "318100",
+    "nick": "Luiz Felipe",
+    "name": "Luiz Felipe",
+    "last_name": "Ramos Marchi",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/318100.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "318100",
+    "nick": "Luiz Felipe",
+    "name": "Luiz Felipe",
+    "last_name": "Ramos Marchi",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/318100.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "318100",
+    "nick": "Luiz Felipe",
+    "name": "Luiz Felipe",
+    "last_name": "Ramos Marchi",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/318100.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "318100",
+    "nick": "Luiz Felipe",
+    "name": "Luiz Felipe",
+    "last_name": "Ramos Marchi",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/318100.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "318100",
+    "nick": "Luiz Felipe",
+    "name": "Luiz Felipe",
+    "last_name": "Ramos Marchi",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/318100.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "318100",
+    "nick": "Luiz Felipe",
+    "name": "Luiz Felipe",
+    "last_name": "Ramos Marchi",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/318100.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2020",
+     "category_id": "155",
+     "category_name": "Primera Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_dinamarca.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "318100",
+    "nick": "Luiz Felipe",
+    "name": "Luiz Felipe",
+    "last_name": "Ramos Marchi",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/318100.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2018",
+     "category_id": "241",
+     "category_name": "División Belga 2",
+     "logo": "https://t.resfu.com/media/img/league_logos/belgium.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "318100",
+    "nick": "Luiz Felipe",
+    "name": "Luiz Felipe",
+    "last_name": "Ramos Marchi",
+    "role": "2",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/318100.jpg?size=180x&lossy=1&v=28",
+    "injured": null,
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "5",
+     "suspension_name": "Razones disciplinarias",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2023",
+     "category_id": "100",
+     "category_name": "Liga Croata HNL",
+     "logo": "https://t.resfu.com/media/img/league_logos/hnl.png?size=60x&lossy=1&v=28"
+    }
+   },
+   {
+    "player_id": "437453",
+    "nick": "Paul",
+    "name": "Edgar Paul",
+    "last_name": "Akouokou",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/437453.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "2",
+     "suspension_name": "Roja directa",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2022",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "437453",
+    "nick": "Paul",
+    "name": "Edgar Paul",
+    "last_name": "Akouokou",
+    "role": "3",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/437453.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "1",
+     "suspension_name": "Roja (2ª amarilla)",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2021",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   },
+   {
+    "player_id": "496864",
+    "nick": "Juan Cruz",
+    "name": "Juan Cruz",
+    "last_name": "Díaz Espósito",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/496864.jpg?size=180x&lossy=1&v=28",
+    "injured": {
+     "injured_start": "2023-02-07",
+     "injured_end": null,
+     "injured_type": "1220",
+     "injured_name": false,
+     "injured_return": "Late March 2023"
+    },
+    "suspension": null
+   },
+   {
+    "player_id": "833666",
+    "nick": "Luiz Henrique",
+    "name": "Luiz Henrique",
+    "last_name": "André Rosa Da Silva",
+    "role": "4",
+    "team_id": "486",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/833666.jpg?size=180x&lossy=1&v=28",
+    "suspension": {
+     "suspension_start": "",
+     "suspension_end": "",
+     "suspension_type": "4",
+     "suspension_name": "Sanción disciplinaria",
+     "suspension_start_round": "",
+     "suspension_end_round": "",
+     "league_id": "2021",
+     "category_id": "234",
+     "category_name": "Segunda Dinamarca",
+     "logo": "https://t.resfu.com/media/img/league_logos/segunda_danesa.png?size=60x&lossy=1&v=28"
+    },
+    "injured": null
+   }
+  ],
+  "transfer": {
+   "id": "1229968",
+   "transfer_id": "283548",
+   "valor": "",
+   "img": "https://t.resfu.com/img_data/players/medium/283548.jpg?size=150x&lossy=1&v=28",
+   "rimg": "https://t.resfu.com/img_data/players/medium/283548.jpg?&v=28",
+   "budget_date": "2023-02-16",
+   "player_name": "Kike Pérez",
+   "player_flag": "https://t.resfu.com/media/img/flags/st3/large/es.png?size=60x&lossy=1&v=28",
+   "player_role": "3",
+   "steama": "https://t.resfu.com/img_data/escudos/medium/486.jpg?size=60x&lossy=1&v=28",
+   "steamd": "https://t.resfu.com/img_data/escudos/medium/2654.jpg?size=60x&lossy=1&v=28",
+   "type": "rumour",
+   "year": "2023",
+   "transfer_type_str": "Traspaso",
+   "transfer_type": 2,
+   "title": "Rumor: Real Betis podría fichar a Kike Pérez procedente del Real Valladolid",
+   "budget_type": "1"
+  },
+  "team_stats": {
+   "age_avg": 28.96,
+   "height_avg": 181.4,
+   "total_players": 25,
+   "current_value": 269300000.00000006
+  },
+  "team_bio": null,
+  "stadium_info": {
+   "address": "Avenida de la Palmera, 41012, Sevilla",
+   "city": "Sevilla, España",
+   "img_stadium": "https://cdn.resfu.com/img_data/estadios/original/486.jpg?size=640x460&lossy=1&v=28",
+   "stadium": "Benito Villamarín",
+   "others": [
+    {
+     "isFeature": false,
+     "key": "yearBuilt",
+     "value": "1929"
+    },
+    {
+     "isFeature": false,
+     "key": "seats",
+     "value": "60721"
+    },
+    {
+     "isFeature": false,
+     "key": "size",
+     "value": "105 x 68 metros"
+    },
+    {
+     "isFeature": false,
+     "key": "grass",
+     "value": "Césped natural"
+    },
+    {
+     "isFeature": false,
+     "key": "telephone",
+     "value": "+34 955 463 955"
+    },
+    {
+     "isFeature": false,
+     "key": "fax",
+     "value": "+34 (954) 614 774"
+    },
+    {
+     "isFeature": false,
+     "key": "email",
+     "value": "info@realbetisbalompie.es"
+    }
+   ]
+  },
+  "social_networks": [
+   {
+    "title": "Sitio web",
+    "site": "http://www.realbetisbalompie.es/",
+    "link": "http://www.realbetisbalompie.es/",
+    "icon": "ic_world_black_of"
+   },
+   {
+    "title": "Twitter Club",
+    "site": "@RealBetis",
+    "link": "https://twitter.com/RealBetis",
+    "icon": "ic_social_twitter_on"
+   }
+  ],
+  "statistics_resume": [
+   {
+    "id": "486",
+    "team_name": "Real Betis",
+    "team_shield": "https://t.resfu.com/img_data/escudos/medium/486.jpg?size=120x&lossy=1&v=28",
+    "year": "2023",
+    "season": "2022/23",
+    "games_played": 35,
+    "goals": 51,
+    "assists": 32,
+    "yellow_cards": 80,
+    "red_cards": 11,
+    "competitions": [
+     {
+      "id": "1",
+      "team_name": "Real Betis",
+      "team_shield": "https://t.resfu.com/img_data/escudos/medium/1.jpg?size=120x&lossy=1&v=28",
+      "year": "2023",
+      "season": "2022/23",
+      "games_played": 25,
+      "goals": 30,
+      "assists": 15,
+      "yellow_cards": 56,
+      "red_cards": 10,
+      "name": "La Liga",
+      "logo": "https://t.resfu.com/media/img/league_logos/primera.png?size=60x&lossy=1&v=28"
+     },
+     {
+      "id": "117",
+      "team_name": "Real Betis",
+      "team_shield": "https://t.resfu.com/img_data/escudos/medium/117.jpg?size=120x&lossy=1&v=28",
+      "year": "2023",
+      "season": "2022/23",
+      "games_played": 7,
+      "goals": 13,
+      "assists": 10,
+      "yellow_cards": 18,
+      "red_cards": 0,
+      "name": "Europa League",
+      "logo": "https://t.resfu.com/media/img/league_logos/eleague.png?size=60x&lossy=1&v=28"
+     },
+     {
+      "id": "129",
+      "team_name": "Real Betis",
+      "team_shield": "https://t.resfu.com/img_data/escudos/medium/129.jpg?size=120x&lossy=1&v=28",
+      "year": "2023",
+      "season": "2022/23",
+      "games_played": 2,
+      "goals": 6,
+      "assists": 5,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "name": "Copa del Rey",
+      "logo": "https://t.resfu.com/media/img/league_logos/copa_del_rey.png?size=60x&lossy=1&v=28"
+     },
+     {
+      "id": "132",
+      "team_name": "Real Betis",
+      "team_shield": "https://t.resfu.com/img_data/escudos/medium/132.jpg?size=120x&lossy=1&v=28",
+      "year": "2023",
+      "season": "2022/23",
+      "games_played": 1,
+      "goals": 2,
+      "assists": 2,
+      "yellow_cards": 5,
+      "red_cards": 1,
+      "name": "Supercopa",
+      "logo": "https://t.resfu.com/media/img/league_logos/supercopa_espana.png?size=60x&lossy=1&v=28"
+     }
+    ]
+   },
+   {
+    "id": "486",
+    "team_name": "Real Betis",
+    "team_shield": "https://t.resfu.com/img_data/escudos/medium/486.jpg?size=120x&lossy=1&v=28",
+    "year": "2022",
+    "season": "2021/22",
+    "games_played": 56,
+    "goals": 97,
+    "assists": 69,
+    "yellow_cards": 118,
+    "red_cards": 7,
+    "competitions": [
+     {
+      "id": "1",
+      "team_name": "Real Betis",
+      "team_shield": "https://t.resfu.com/img_data/escudos/medium/1.jpg?size=120x&lossy=1&v=28",
+      "year": "2022",
+      "season": "2021/22",
+      "games_played": 38,
+      "goals": 61,
+      "assists": 45,
+      "yellow_cards": 86,
+      "red_cards": 6,
+      "name": "La Liga",
+      "logo": "https://t.resfu.com/media/img/league_logos/primera.png?size=60x&lossy=1&v=28"
+     },
+     {
+      "id": "117",
+      "team_name": "Real Betis",
+      "team_shield": "https://t.resfu.com/img_data/escudos/medium/117.jpg?size=120x&lossy=1&v=28",
+      "year": "2022",
+      "season": "2021/22",
+      "games_played": 10,
+      "goals": 15,
+      "assists": 12,
+      "yellow_cards": 19,
+      "red_cards": 1,
+      "name": "Europa League",
+      "logo": "https://t.resfu.com/media/img/league_logos/eleague.png?size=60x&lossy=1&v=28"
+     },
+     {
+      "id": "129",
+      "team_name": "Real Betis",
+      "team_shield": "https://t.resfu.com/img_data/escudos/medium/129.jpg?size=120x&lossy=1&v=28",
+      "year": "2022",
+      "season": "2021/22",
+      "games_played": 8,
+      "goals": 21,
+      "assists": 12,
+      "yellow_cards": 13,
+      "red_cards": 0,
+      "name": "Copa del Rey",
+      "logo": "https://t.resfu.com/media/img/league_logos/copa_del_rey.png?size=60x&lossy=1&v=28"
+     }
+    ]
+   },
+   {
+    "id": "486",
+    "team_name": "Real Betis",
+    "team_shield": "https://t.resfu.com/img_data/escudos/medium/486.jpg?size=120x&lossy=1&v=28",
+    "year": "2021",
+    "season": "2020/21",
+    "games_played": 43,
+    "goals": 61,
+    "assists": 40,
+    "yellow_cards": 97,
+    "red_cards": 9,
+    "competitions": [
+     {
+      "id": "1",
+      "team_name": "Real Betis",
+      "team_shield": "https://t.resfu.com/img_data/escudos/medium/1.jpg?size=120x&lossy=1&v=28",
+      "year": "2021",
+      "season": "2020/21",
+      "games_played": 38,
+      "goals": 50,
+      "assists": 32,
+      "yellow_cards": 91,
+      "red_cards": 8,
+      "name": "La Liga",
+      "logo": "https://t.resfu.com/media/img/league_logos/primera.png?size=60x&lossy=1&v=28"
+     },
+     {
+      "id": "129",
+      "team_name": "Real Betis",
+      "team_shield": "https://t.resfu.com/img_data/escudos/medium/129.jpg?size=120x&lossy=1&v=28",
+      "year": "2021",
+      "season": "2020/21",
+      "games_played": 5,
+      "goals": 11,
+      "assists": 8,
+      "yellow_cards": 6,
+      "red_cards": 1,
+      "name": "Copa del Rey",
+      "logo": "https://t.resfu.com/media/img/league_logos/copa_del_rey.png?size=60x&lossy=1&v=28"
+     }
+    ]
+   },
+   {
+    "id": "486",
+    "team_name": "Real Betis",
+    "team_shield": "https://t.resfu.com/img_data/escudos/medium/486.jpg?size=120x&lossy=1&v=28",
+    "year": "2020",
+    "season": "2019/20",
+    "games_played": 41,
+    "goals": 57,
+    "assists": 41,
+    "yellow_cards": 113,
+    "red_cards": 9,
+    "competitions": [
+     {
+      "id": "1",
+      "team_name": "Real Betis",
+      "team_shield": "https://t.resfu.com/img_data/escudos/medium/1.jpg?size=120x&lossy=1&v=28",
+      "year": "2020",
+      "season": "2019/20",
+      "games_played": 38,
+      "goals": 48,
+      "assists": 35,
+      "yellow_cards": 107,
+      "red_cards": 9,
+      "name": "La Liga",
+      "logo": "https://t.resfu.com/media/img/league_logos/primera.png?size=60x&lossy=1&v=28"
+     },
+     {
+      "id": "129",
+      "team_name": "Real Betis",
+      "team_shield": "https://t.resfu.com/img_data/escudos/medium/129.jpg?size=120x&lossy=1&v=28",
+      "year": "2020",
+      "season": "2019/20",
+      "games_played": 3,
+      "goals": 9,
+      "assists": 6,
+      "yellow_cards": 6,
+      "red_cards": 0,
+      "name": "Copa del Rey",
+      "logo": "https://t.resfu.com/media/img/league_logos/copa_del_rey.png?size=60x&lossy=1&v=28"
+     }
+    ]
+   }
+  ],
+  "players_featured": [
+   {
+    "icon": "ic_tb_partidosjugados_b",
+    "id": "833666",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/833666.jpg?size=180x&lossy=1&v=28",
+    "player_name": "Luiz Henrique",
+    "title": "team_player_feature_matches",
+    "value": "33",
+    "valueType": "integer"
+   },
+   {
+    "icon": "accion1",
+    "id": "162561",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/162561.jpg?size=180x&lossy=1&v=28",
+    "player_name": "Borja Iglesias",
+    "title": "team_player_feature_goal",
+    "value": "11",
+    "valueType": "integer"
+   },
+   {
+    "icon": "ic_tb_cronos_b",
+    "id": "79913",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "player_name": "G. Pezzella",
+    "title": "team_player_feature_minutes",
+    "value": "2256",
+    "valueType": "minutes"
+   },
+   {
+    "icon": "accion4",
+    "id": "23581",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/23581.jpg?size=180x&lossy=1&v=28",
+    "player_name": "A. Guardado",
+    "title": "team_player_feature_cards",
+    "value": "8",
+    "valueType": "integer"
+   },
+   {
+    "icon": "accion3",
+    "id": "318100",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/318100.jpg?size=180x&lossy=1&v=28",
+    "player_name": "Luiz Felipe",
+    "title": "team_player_feature_red_cards",
+    "value": "3",
+    "valueType": "integer"
+   },
+   {
+    "icon": "accion22",
+    "id": "162561",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/162561.jpg?size=180x&lossy=1&v=28",
+    "player_name": "Borja Iglesias",
+    "title": "team_player_feature_assits",
+    "value": "5",
+    "valueType": "integer"
+   },
+   {
+    "icon": "ic_tb_calendar_b",
+    "id": "23384",
+    "player_avatar": "https://t.resfu.com/img_data/players/medium/23384.jpg?size=180x&lossy=1&v=28",
+    "player_name": "Joaquín",
+    "title": "team_player_feature_age",
+    "value": "41",
+    "valueType": "integer"
+   }
+  ],
+  "achievements": [
+   {
+    "name": "La Liga",
+    "id": "1",
+    "group": "1",
+    "year": "1935",
+    "times": 1,
+    "image": "https://t.resfu.com/media/img/league_logos/primera.png?size=120x&lossy=1&v=28"
+   },
+   {
+    "name": "Copa del Rey",
+    "id": "129",
+    "group": "0",
+    "year": "2022",
+    "times": 3,
+    "image": "https://t.resfu.com/media/img/league_logos/copa_del_rey.png?size=120x&lossy=1&v=28"
+   },
+   {
+    "name": "Second Division",
+    "id": "2",
+    "group": "1",
+    "year": "2015",
+    "times": 7,
+    "image": "https://t.resfu.com/media/img/league_logos/segunda.png?size=120x&lossy=1&v=28"
+   },
+   {
+    "name": "Ramón de Carranza Trophy",
+    "id": "1971",
+    "group": "0",
+    "year": "2019",
+    "times": 1,
+    "image": "https://t.resfu.com/media/img/league_logos/ramon_carranza.png?size=120x&lossy=1&v=28"
+   },
+   {
+    "name": "Tercera Division",
+    "id": "4",
+    "group": "6",
+    "year": "1954",
+    "times": 1,
+    "image": "https://t.resfu.com/media/img/league_logos/tercera_espana.png?size=120x&lossy=1&v=28"
+   }
+  ],
+  "competitions_links": [
+   {
+    "id": "1",
+    "league_id": "67669",
+    "teamId": "6514932",
+    "current_round": "26",
+    "total_rounds": "38",
+    "title": "La Liga",
+    "subtitle": "2022/23",
+    "extra": "26/38",
+    "group": "1",
+    "year": "2023",
+    "img": "https://t.resfu.com/media/img/league_logos/primera.png?size=120x&lossy=1&v=28",
+    "isFinished": false,
+    "played": 25,
+    "win": 12,
+    "draw": 6,
+    "lost": 7,
+    "winPercent": 48
+   },
+   {
+    "id": "129",
+    "league_id": "69563",
+    "teamId": "6545742",
+    "current_round": "7",
+    "total_rounds": "8",
+    "title": "Copa del Rey",
+    "subtitle": "2022/23",
+    "extra": "",
+    "group": "0",
+    "year": "2023",
+    "img": "https://t.resfu.com/media/img/league_logos/copa_del_rey.png?size=120x&lossy=1&v=28",
+    "isFinished": false,
+    "played": 2,
+    "win": 1,
+    "draw": 1,
+    "lost": 0,
+    "winPercent": 50
+   },
+   {
+    "id": "117",
+    "league_id": "70409",
+    "teamId": "6559208",
+    "current_round": "2",
+    "total_rounds": "5",
+    "title": "Europa League",
+    "subtitle": "2022/23",
+    "extra": "",
+    "group": "0",
+    "year": "2023",
+    "img": "https://t.resfu.com/media/img/league_logos/eleague.png?size=120x&lossy=1&v=28",
+    "isFinished": false,
+    "played": 7,
+    "win": 5,
+    "draw": 1,
+    "lost": 1,
+    "winPercent": 71
+   },
+   {
+    "id": "132",
+    "league_id": "67728",
+    "teamId": "6515973",
+    "current_round": "2",
+    "total_rounds": "2",
+    "title": "Supercopa",
+    "subtitle": "2022/23",
+    "extra": "",
+    "group": "0",
+    "year": "2023",
+    "img": "https://t.resfu.com/media/img/league_logos/supercopa_espana.png?size=120x&lossy=1&v=28",
+    "isFinished": true,
+    "played": 1,
+    "win": 0,
+    "draw": 1,
+    "lost": 0,
+    "winPercent": 0
+   }
+  ],
+  "lineups": null,
+  "squad": [
+   {
+    "id": "148767",
+    "title": "Rui Silva",
+    "img": "https://t.resfu.com/img_data/players/medium/148767.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "1",
+    "squad_number": "13",
+    "rating": "76",
+    "rating_diff": "-1",
+    "total_value": 9.91,
+    "hasCompare": false
+   },
+   {
+    "id": "23636",
+    "title": "Claudio Bravo",
+    "img": "https://t.resfu.com/img_data/players/medium/23636.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "1",
+    "squad_number": "1",
+    "rating": "75",
+    "rating_diff": "-1",
+    "total_value": 0.27,
+    "hasCompare": false
+   },
+   {
+    "id": "235682",
+    "title": "Dani Martín",
+    "img": "https://t.resfu.com/img_data/players/medium/235682.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "1",
+    "squad_number": "25",
+    "rating": "49",
+    "rating_diff": "-8",
+    "total_value": 1.1,
+    "hasCompare": false
+   },
+   {
+    "id": "240682",
+    "title": "Fran Vieites",
+    "img": "https://t.resfu.com/img_data/players/medium/240682.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "1",
+    "squad_number": "30",
+    "rating": "43",
+    "rating_diff": "2",
+    "total_value": 0.2,
+    "hasCompare": false
+   },
+   {
+    "id": "79913",
+    "title": "G. Pezzella",
+    "img": "https://t.resfu.com/img_data/players/medium/79913.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "16",
+    "rating": "79",
+    "rating_diff": "0",
+    "total_value": 7.77,
+    "hasCompare": false
+   },
+   {
+    "id": "837119",
+    "title": "Abner Vinicius",
+    "img": "https://t.resfu.com/img_data/players/medium/837119.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "20",
+    "rating": "76",
+    "rating_diff": "-1",
+    "total_value": 12.86,
+    "hasCompare": false
+   },
+   {
+    "id": "182502",
+    "title": "Y. Sabaly",
+    "img": "https://t.resfu.com/img_data/players/medium/182502.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "23",
+    "rating": "75",
+    "rating_diff": "2",
+    "total_value": 7.13,
+    "hasCompare": false
+   },
+   {
+    "id": "318100",
+    "title": "Luiz Felipe",
+    "img": "https://t.resfu.com/img_data/players/medium/318100.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "19",
+    "rating": "74",
+    "rating_diff": "0",
+    "total_value": 13.39,
+    "hasCompare": false
+   },
+   {
+    "id": "171314",
+    "title": "Edgar González",
+    "img": "https://t.resfu.com/img_data/players/medium/171314.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "3",
+    "rating": "71",
+    "rating_diff": "0",
+    "total_value": 7.35,
+    "hasCompare": false
+   },
+   {
+    "id": "342270",
+    "title": "J. Miranda",
+    "img": "https://t.resfu.com/img_data/players/medium/342270.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "33",
+    "rating": "71",
+    "rating_diff": "2",
+    "total_value": 12.26,
+    "hasCompare": false
+   },
+   {
+    "id": "311763",
+    "title": "A. Ruibal",
+    "img": "https://t.resfu.com/img_data/players/medium/311763.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "24",
+    "rating": "71",
+    "rating_diff": "1",
+    "total_value": 4.86,
+    "hasCompare": false
+   },
+   {
+    "id": "43642",
+    "title": "V. Ruiz",
+    "img": "https://t.resfu.com/img_data/players/medium/43642.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "6",
+    "rating": "66",
+    "rating_diff": "-5",
+    "total_value": 1.52,
+    "hasCompare": false
+   },
+   {
+    "id": "41104",
+    "title": "M. Montoya",
+    "img": "https://t.resfu.com/img_data/players/medium/41104.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "2",
+    "rating": "56",
+    "rating_diff": "-4",
+    "total_value": 1.26,
+    "hasCompare": false
+   },
+   {
+    "id": "1018254",
+    "title": "Félix Garreta",
+    "img": "https://t.resfu.com/img_data/players/medium/1018254.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "35",
+    "rating": "55",
+    "rating_diff": "9",
+    "total_value": 0.06,
+    "hasCompare": false
+   },
+   {
+    "id": "828668",
+    "title": "Fran Delgado",
+    "img": "https://t.resfu.com/img_data/players/medium/828668.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "32",
+    "rating": "49",
+    "rating_diff": "4",
+    "total_value": 0.48,
+    "hasCompare": false
+   },
+   {
+    "id": "896609",
+    "title": "Visus",
+    "img": "https://t.resfu.com/img_data/players/medium/896609.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "2",
+    "squad_number": "34",
+    "rating": "48",
+    "rating_diff": "2",
+    "total_value": 0.12,
+    "hasCompare": false
+   },
+   {
+    "id": "36167",
+    "title": "S. Canales",
+    "img": "https://t.resfu.com/img_data/players/medium/36167.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "3",
+    "squad_number": "10",
+    "rating": "83",
+    "rating_diff": "-1",
+    "total_value": 16.05,
+    "hasCompare": false
+   },
+   {
+    "id": "186470",
+    "title": "N. Fekir",
+    "img": "https://t.resfu.com/img_data/players/medium/186470.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "3",
+    "squad_number": "8",
+    "rating": "82",
+    "rating_diff": "-1",
+    "total_value": 32.54,
+    "hasCompare": false
+   },
+   {
+    "id": "239901",
+    "title": "G. Rodriguez",
+    "img": "https://t.resfu.com/img_data/players/medium/239901.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "3",
+    "squad_number": "5",
+    "rating": "80",
+    "rating_diff": "-2",
+    "total_value": 29.84,
+    "hasCompare": false
+   },
+   {
+    "id": "108556",
+    "title": "W. Carvalho",
+    "img": "https://t.resfu.com/img_data/players/medium/108556.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "3",
+    "squad_number": "14",
+    "rating": "79",
+    "rating_diff": "3",
+    "total_value": 21.49,
+    "hasCompare": false
+   },
+   {
+    "id": "23581",
+    "title": "A. Guardado",
+    "img": "https://t.resfu.com/img_data/players/medium/23581.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "3",
+    "squad_number": "18",
+    "rating": "71",
+    "rating_diff": "0",
+    "total_value": 1.13,
+    "hasCompare": false
+   },
+   {
+    "id": "759872",
+    "title": "Rodri",
+    "img": "https://t.resfu.com/img_data/players/medium/759872.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "3",
+    "squad_number": "28",
+    "rating": "71",
+    "rating_diff": "6",
+    "total_value": 11.9,
+    "hasCompare": false
+   },
+   {
+    "id": "437453",
+    "title": "Paul",
+    "img": "https://t.resfu.com/img_data/players/medium/437453.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "3",
+    "squad_number": "4",
+    "rating": "58",
+    "rating_diff": "2",
+    "total_value": 3.41,
+    "hasCompare": false
+   },
+   {
+    "id": "162561",
+    "title": "Borja Iglesias",
+    "img": "https://t.resfu.com/img_data/players/medium/162561.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "4",
+    "squad_number": "9",
+    "rating": "81",
+    "rating_diff": "2",
+    "total_value": 21.93,
+    "hasCompare": false
+   },
+   {
+    "id": "833666",
+    "title": "Luiz Henrique",
+    "img": "https://t.resfu.com/img_data/players/medium/833666.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "4",
+    "squad_number": "11",
+    "rating": "76",
+    "rating_diff": "3",
+    "total_value": 17.21,
+    "hasCompare": false
+   },
+   {
+    "id": "43629",
+    "title": "Juanmi",
+    "img": "https://t.resfu.com/img_data/players/medium/43629.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "4",
+    "squad_number": "7",
+    "rating": "75",
+    "rating_diff": "0",
+    "total_value": 14.37,
+    "hasCompare": false
+   },
+   {
+    "id": "48594",
+    "title": "Willian José",
+    "img": "https://t.resfu.com/img_data/players/medium/48594.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "4",
+    "squad_number": "12",
+    "rating": "71",
+    "rating_diff": "-4",
+    "total_value": 8.63,
+    "hasCompare": false
+   },
+   {
+    "id": "130540",
+    "title": "Ayoze",
+    "img": "https://t.resfu.com/img_data/players/medium/130540.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "4",
+    "squad_number": "21",
+    "rating": "64",
+    "rating_diff": "-1",
+    "total_value": 7.93,
+    "hasCompare": false
+   },
+   {
+    "id": "23384",
+    "title": "Joaquín",
+    "img": "https://t.resfu.com/img_data/players/medium/23384.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "4",
+    "squad_number": "17",
+    "rating": "60",
+    "rating_diff": "-4",
+    "total_value": 0.54,
+    "hasCompare": false
+   },
+   {
+    "id": "496864",
+    "title": "Juan Cruz",
+    "img": "https://t.resfu.com/img_data/players/medium/496864.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "4",
+    "squad_number": "29",
+    "rating": "55",
+    "rating_diff": "2",
+    "total_value": 1.4,
+    "hasCompare": false
+   },
+   {
+    "id": "343148",
+    "title": "Lara",
+    "img": "https://t.resfu.com/img_data/players/medium/343148.jpg?size=180x&lossy=1&v=28",
+    "type": "player",
+    "rol": "4",
+    "squad_number": "41",
+    "rating": "49",
+    "rating_diff": "-3",
+    "total_value": 0.39,
+    "hasCompare": false
+   }
+  ],
+  "team_ratings": [
+   {
+    "value": "92",
+    "name": "rating_overall"
+   },
+   {
+    "value": 76,
+    "name": "rating_squad"
+   },
+   {
+    "value": 76,
+    "name": "rating_goal_keeper"
+   },
+   {
+    "value": 74,
+    "name": "rating_defense"
+   },
+   {
+    "value": 78,
+    "name": "rating_mield"
+   },
+   {
+    "value": 76,
+    "name": "rating_atack"
+   }
+  ],
+  "market_progression": {
+   "stats": [
+    {
+     "season": "12/13",
+     "year": "2013",
+     "ventas": "0.000",
+     "ventas_mv": "8.500",
+     "compras": "2.150",
+     "compras_mv": "10.200",
+     "balance": "-2.150",
+     "real_year": "2013"
+    },
+    {
+     "season": "13/14",
+     "year": "2014",
+     "ventas": "8.080",
+     "ventas_mv": "37.200",
+     "compras": "3.050",
+     "compras_mv": "26.850",
+     "balance": "5.030",
+     "real_year": "2014"
+    },
+    {
+     "season": "14/15",
+     "year": "2015",
+     "ventas": "1.400",
+     "ventas_mv": "17.200",
+     "compras": "3.500",
+     "compras_mv": "18.100",
+     "balance": "-2.100",
+     "real_year": "2015"
+    },
+    {
+     "season": "15/16",
+     "year": "2016",
+     "ventas": "0.200",
+     "ventas_mv": "13.400",
+     "compras": "6.600",
+     "compras_mv": "27.100",
+     "balance": "-6.400",
+     "real_year": "2016"
+    },
+    {
+     "season": "16/17",
+     "year": "2017",
+     "ventas": "8.000",
+     "ventas_mv": "28.300",
+     "compras": "4.600",
+     "compras_mv": "20.200",
+     "balance": "3.400",
+     "real_year": "2017"
+    },
+    {
+     "season": "17/18",
+     "year": "2018",
+     "ventas": "9.970",
+     "ventas_mv": "24.600",
+     "compras": "5.500",
+     "compras_mv": "19.900",
+     "balance": "4.470",
+     "real_year": "2018"
+    },
+    {
+     "season": "18/19",
+     "year": "2019",
+     "ventas": "7.500",
+     "ventas_mv": "17.600",
+     "compras": "19.500",
+     "compras_mv": "28.400",
+     "balance": "-12.000",
+     "real_year": "2019"
+    },
+    {
+     "season": "19/20",
+     "year": "2020",
+     "ventas": "2.500",
+     "ventas_mv": "12.600",
+     "compras": "5.000",
+     "compras_mv": "7.100",
+     "balance": "-2.500",
+     "real_year": "2020"
+    },
+    {
+     "season": "20/21",
+     "year": "2021",
+     "ventas": "1.000",
+     "ventas_mv": "9.200",
+     "compras": "0.000",
+     "compras_mv": "7.700",
+     "balance": "1.000",
+     "real_year": "2021"
+    },
+    {
+     "season": "21/22",
+     "year": "2022",
+     "ventas": "0.000",
+     "ventas_mv": "14.800",
+     "compras": "0.000",
+     "compras_mv": "0.000",
+     "balance": "0.000",
+     "real_year": "2022"
+    }
+   ]
+  },
+  "market_info": {
+   "data": [
+    {
+     "value": 269300000.00000006,
+     "key": "market_value_current_squad",
+     "isFeature": true,
+     "unit": "€",
+     "type": 2
+    }
+   ]
+  },
+  "transfer_players_featured": null,
+  "rival_teams": [
+   {
+    "id": "369",
+    "title": "Atlético",
+    "img": "https://t.resfu.com/img_data/escudos/medium/369.jpg?size=120x&lossy=1&v=28",
+    "rating": "93",
+    "rating_diff": 1,
+    "hasCompare": true
+   },
+   {
+    "id": "603",
+    "title": "Cádiz",
+    "img": "https://t.resfu.com/img_data/escudos/medium/603.jpg?size=120x&lossy=1&v=28",
+    "rating": "82",
+    "rating_diff": -10,
+    "hasCompare": true
+   },
+   {
+    "id": "998",
+    "title": "Espanyol",
+    "img": "https://t.resfu.com/img_data/escudos/medium/998.jpg?size=120x&lossy=1&v=28",
+    "rating": "84",
+    "rating_diff": -8,
+    "hasCompare": true
+   },
+   {
+    "id": "1623",
+    "title": "Mallorca",
+    "img": "https://t.resfu.com/img_data/escudos/medium/1623.jpg?size=120x&lossy=1&v=28",
+    "rating": "83",
+    "rating_diff": -9,
+    "hasCompare": true
+   },
+   {
+    "id": "1635",
+    "title": "Man. Utd",
+    "img": "https://t.resfu.com/img_data/escudos/medium/1635.jpg?size=120x&lossy=1&v=28",
+    "rating": "90",
+    "rating_diff": -2,
+    "hasCompare": true
+   },
+   {
+    "id": "1887",
+    "title": "Osasuna",
+    "img": "https://t.resfu.com/img_data/escudos/medium/1887.jpg?size=120x&lossy=1&v=28",
+    "rating": "86",
+    "rating_diff": -6,
+    "hasCompare": true
+   }
+  ],
+  "rival_teams_competition": [
+   {
+    "id": "429",
+    "position": "1",
+    "title": "Barcelona",
+    "img": "https://t.resfu.com/img_data/escudos/medium/429.jpg?size=120x&lossy=1&v=28",
+    "rating": "94",
+    "rating_diff": 4,
+    "hasCompare": true
+   },
+   {
+    "id": "2107",
+    "position": "2",
+    "title": "Real Madrid",
+    "img": "https://t.resfu.com/img_data/escudos/medium/2107.jpg?size=120x&lossy=1&v=28",
+    "rating": "95",
+    "rating_diff": 5,
+    "hasCompare": true
+   },
+   {
+    "id": "369",
+    "position": "3",
+    "title": "Atlético",
+    "img": "https://t.resfu.com/img_data/escudos/medium/369.jpg?size=120x&lossy=1&v=28",
+    "rating": "91",
+    "rating_diff": 1,
+    "hasCompare": true
+   },
+   {
+    "id": "2120",
+    "position": "4",
+    "title": "R. Sociedad",
+    "img": "https://t.resfu.com/img_data/escudos/medium/2120.jpg?size=120x&lossy=1&v=28",
+    "rating": "90",
+    "rating_diff": 0,
+    "hasCompare": true
+   },
+   {
+    "id": "2716",
+    "position": "6",
+    "title": "Villarreal",
+    "img": "https://t.resfu.com/img_data/escudos/medium/2716.jpg?size=120x&lossy=1&v=28",
+    "rating": "90",
+    "rating_diff": 0,
+    "hasCompare": true
+   },
+   {
+    "id": "2080",
+    "position": "7",
+    "title": "Rayo Vallecano",
+    "img": "https://t.resfu.com/img_data/escudos/medium/2080.jpg?size=120x&lossy=1&v=28",
+    "rating": "82",
+    "rating_diff": -8,
+    "hasCompare": true
+   },
+   {
+    "id": "1887",
+    "position": "8",
+    "title": "Osasuna",
+    "img": "https://t.resfu.com/img_data/escudos/medium/1887.jpg?size=120x&lossy=1&v=28",
+    "rating": "84",
+    "rating_diff": -6,
+    "hasCompare": true
+   },
+   {
+    "id": "347",
+    "position": "9",
+    "title": "Athletic",
+    "img": "https://t.resfu.com/img_data/escudos/medium/347.jpg?size=120x&lossy=1&v=28",
+    "rating": "88",
+    "rating_diff": -2,
+    "hasCompare": true
+   },
+   {
+    "id": "1623",
+    "position": "10",
+    "title": "Mallorca",
+    "img": "https://t.resfu.com/img_data/escudos/medium/1623.jpg?size=120x&lossy=1&v=28",
+    "rating": "80",
+    "rating_diff": -10,
+    "hasCompare": true
+   },
+   {
+    "id": "712",
+    "position": "11",
+    "title": "Celta",
+    "img": "https://t.resfu.com/img_data/escudos/medium/712.jpg?size=120x&lossy=1&v=28",
+    "rating": "83",
+    "rating_diff": -7,
+    "hasCompare": true
+   },
+   {
+    "id": "1236",
+    "position": "12",
+    "title": "Girona",
+    "img": "https://t.resfu.com/img_data/escudos/medium/1236.jpg?size=120x&lossy=1&v=28",
+    "rating": "79",
+    "rating_diff": -11,
+    "hasCompare": true
+   },
+   {
+    "id": "1102",
+    "position": "13",
+    "title": "Sevilla",
+    "img": "https://t.resfu.com/img_data/escudos/medium/1102.jpg?size=120x&lossy=1&v=28",
+    "rating": "88",
+    "rating_diff": -2,
+    "hasCompare": true
+   },
+   {
+    "id": "2654",
+    "position": "14",
+    "title": "Real Valladolid",
+    "img": "https://t.resfu.com/img_data/escudos/medium/2654.jpg?size=120x&lossy=1&v=28",
+    "rating": "78",
+    "rating_diff": -12,
+    "hasCompare": true
+   },
+   {
+    "id": "998",
+    "position": "15",
+    "title": "Espanyol",
+    "img": "https://t.resfu.com/img_data/escudos/medium/998.jpg?size=120x&lossy=1&v=28",
+    "rating": "81",
+    "rating_diff": -9,
+    "hasCompare": true
+   },
+   {
+    "id": "603",
+    "position": "16",
+    "title": "Cádiz",
+    "img": "https://t.resfu.com/img_data/escudos/medium/603.jpg?size=120x&lossy=1&v=28",
+    "rating": "80",
+    "rating_diff": -10,
+    "hasCompare": true
+   },
+   {
+    "id": "2647",
+    "position": "17",
+    "title": "Valencia",
+    "img": "https://t.resfu.com/img_data/escudos/medium/2647.jpg?size=120x&lossy=1&v=28",
+    "rating": "85",
+    "rating_diff": -5,
+    "hasCompare": true
+   },
+   {
+    "id": "1217",
+    "position": "18",
+    "title": "Getafe",
+    "img": "https://t.resfu.com/img_data/escudos/medium/1217.jpg?size=120x&lossy=1&v=28",
+    "rating": "83",
+    "rating_diff": -7,
+    "hasCompare": true
+   },
+   {
+    "id": "183",
+    "position": "19",
+    "title": "Almería",
+    "img": "https://t.resfu.com/img_data/escudos/medium/183.jpg?size=120x&lossy=1&v=28",
+    "rating": "79",
+    "rating_diff": -11,
+    "hasCompare": true
+   },
+   {
+    "id": "975",
+    "position": "20",
+    "title": "Elche",
+    "img": "https://t.resfu.com/img_data/escudos/medium/975.jpg?size=120x&lossy=1&v=28",
+    "rating": "74",
+    "rating_diff": -16,
+    "hasCompare": true
+   }
+  ],
+  "summary_season_stats": {
+   "cards": {
+    "value": 80,
+    "value2": "11",
+    "title": "summary_season_cards_team",
+    "rate": 2.6
+   },
+   "summary_stats": [
+    {
+     "value": 35,
+     "title": "summary_season_matches",
+     "icon": "ic_tb_partidosjugados_b"
+    },
+    {
+     "value": 54,
+     "rate": 1.54,
+     "title": "summary_season_goals_team",
+     "icon": "accion1"
+    },
+    {
+     "value": 9,
+     "rate": 0.26,
+     "title": "summary_season_penalty_goals",
+     "icon": "accion2"
+    },
+    {
+     "value": 39,
+     "rate": 1.11,
+     "title": "summary_season_goals_conceded",
+     "icon": "ic_tb_noparadas"
+    }
+   ],
+   "title": "temporada 2022/23",
+   "subtitle": "official_matches"
+  },
+  "last_season_summary": null,
+  "market_value_progression": {
+   "values": [
+    {
+     "teamId": "486",
+     "values": [
+      {
+       "value": 1750,
+       "year": 1999
+      },
+      {
+       "value": 11000,
+       "year": 2000
+      },
+      {
+       "value": 445727,
+       "year": 2001
+      },
+      {
+       "value": 8810546,
+       "year": 2002
+      },
+      {
+       "value": 26517636,
+       "year": 2003
+      },
+      {
+       "value": 32324296,
+       "year": 2004
+      },
+      {
+       "value": 31072273,
+       "year": 2005
+      },
+      {
+       "value": 31153086,
+       "year": 2006
+      },
+      {
+       "value": 23454168,
+       "year": 2007
+      },
+      {
+       "value": 23332138,
+       "year": 2008
+      },
+      {
+       "value": 28472829,
+       "year": 2009
+      },
+      {
+       "value": 38076105,
+       "year": 2010
+      },
+      {
+       "value": 42900351,
+       "year": 2011
+      },
+      {
+       "value": 46770385,
+       "year": 2012
+      },
+      {
+       "value": 84778764,
+       "year": 2013
+      },
+      {
+       "value": 100182133,
+       "year": 2014
+      },
+      {
+       "value": 112046993,
+       "year": 2015
+      },
+      {
+       "value": 137568529,
+       "year": 2016
+      },
+      {
+       "value": 155772565,
+       "year": 2017
+      },
+      {
+       "value": 191346421,
+       "year": 2018
+      },
+      {
+       "value": 236525737,
+       "year": 2019
+      },
+      {
+       "value": 210165683,
+       "year": 2020
+      },
+      {
+       "value": 205140065,
+       "year": 2021
+      },
+      {
+       "value": 279441230,
+       "year": 2022
+      },
+      {
+       "value": 269300000,
+       "year": 2023
+      }
+     ]
+    }
+   ],
+   "value_current": 269300000.00000006,
+   "value_diff": -3.629110135250957
+  },
+  "goals_stats": {
+   "goals_minute": [
+    {
+     "interval": "1'-15'",
+     "minute": 15,
+     "goals": 5
+    },
+    {
+     "interval": "16'-30'",
+     "minute": 30,
+     "goals": 7
+    },
+    {
+     "interval": "31'-45'",
+     "minute": 45,
+     "goals": 13
+    },
+    {
+     "interval": "46'-60'",
+     "minute": 60,
+     "goals": 7
+    },
+    {
+     "interval": "61'-75'",
+     "minute": 75,
+     "goals": 11
+    },
+    {
+     "interval": "76'-90'",
+     "minute": 90,
+     "goals": 9
+    },
+    {
+     "interval": "+90'",
+     "minute": 105,
+     "goals": 6
+    }
+   ]
+  },
+  "market_year": 2023,
+  "summary": [
+   {
+    "id": 21,
+    "title": "",
+    "order": 0
+   },
+   {
+    "id": 26,
+    "title": "",
+    "order": 1
+   },
+   {
+    "id": 2,
+    "title": "",
+    "order": 2
+   },
+   {
+    "id": 24,
+    "title": "",
+    "order": 4
+   },
+   {
+    "id": 18,
+    "title": "info_next_rivalteams",
+    "subtitle": "info_rivalteams_subtitle",
+    "order": 5
+   },
+   {
+    "id": 23,
+    "title": "team_current_season_summary",
+    "order": 6
+   },
+   {
+    "id": 6,
+    "title": "teaminfo_streak",
+    "order": 7
+   },
+   {
+    "id": 12,
+    "title": "team_last_season_summary",
+    "order": 8
+   },
+   {
+    "id": 15,
+    "title": "path",
+    "subtitle": "player_path_subtitle",
+    "order": 9
+   },
+   {
+    "id": 7,
+    "title": "team_injury_suspension_header",
+    "order": 10
+   },
+   {
+    "id": 11,
+    "title": "competition_links_section",
+    "order": 11
+   },
+   {
+    "id": 19,
+    "title": "info_rivalteams_competition",
+    "subtitle": "info_rivalteams_competition_subtitle",
+    "order": 12
+   },
+   {
+    "id": 10,
+    "title": "perfect_lineup",
+    "order": 13
+   },
+   {
+    "id": 16,
+    "title": "info_rating",
+    "subtitle": "",
+    "order": 14
+   },
+   {
+    "id": 14,
+    "title": "page_plantilla",
+    "order": 15
+   },
+   {
+    "id": 25,
+    "title": "info_market_value_title",
+    "order": 16
+   },
+   {
+    "id": 13,
+    "title": "last_transfer_title",
+    "order": 17
+   },
+   {
+    "id": 17,
+    "title": "info_market_transfer_team_title",
+    "order": 17
+   },
+   {
+    "id": 22,
+    "title": "page_palmares",
+    "order": 18
+   },
+   {
+    "id": 3,
+    "title": "",
+    "order": 19
+   },
+   {
+    "id": 4,
+    "title": "estadio",
+    "order": 20
+   },
+   {
+    "id": 5,
+    "title": "encuentralo_en",
+    "order": 21
+   },
+   {
+    "id": 20,
+    "title": "info_relatedteams",
+    "subtitle": "info_relatedteams_subtitle",
+    "order": 22
+   }
+  ]
+ }
+}

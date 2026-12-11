@@ -1,0 +1,277 @@
+{
+ "player": {
+  "player_id": "74892",
+  "nick": "Carvajal",
+  "name": "Daniel",
+  "last_name": "Carvajal Ramos",
+  "foot": "1",
+  "deadDate": null,
+  "weight": "70",
+  "birthdate": "1992-01-11",
+  "birthplace": "Leganés",
+  "bio": "",
+  "palmaresTxt": "primera:2016-17;copa_del_rey:2013-14;champions:2013-14, 2015-16, 2016-17;supercopa_europa:2014, 2016, 2017;mundial_clubes:2014, 2016, 2017;eurocopa_sub_19:2011;supercopa_espana:2017",
+  "city_birth": "Leganés",
+  "twitter": "@DaniCarvajal92",
+  "website": null,
+  "instagram": null,
+  "facebook": null,
+  "role": "2",
+  "height": "173",
+  "age": "31",
+  "CountryCode": "es",
+  "bCountryCode": "es",
+  "CountryCodeb": "",
+  "real_value": "39.445",
+  "total_value_1y": "38.742",
+  "category_id": "1",
+  "pos1": "RB",
+  "pos2": "RWB",
+  "pos3": "LB",
+  "pos4": "CB",
+  "pos1p": "96",
+  "pos2p": "1",
+  "pos3p": "1",
+  "pos4p": "1",
+  "national_team": "3850",
+  "national_caps": "32",
+  "national_lineup": "30",
+  "national_goals": "0",
+  "national_team_u17": "0",
+  "national_team_u19": "6025",
+  "national_team_u20": "0",
+  "national_team_u21": "5621",
+  "national_team_u23": "0",
+  "national_caps_u17": "0",
+  "national_caps_u19": "12",
+  "national_caps_u20": "0",
+  "national_caps_u21": "10",
+  "national_caps_u23": "0",
+  "national_called": "50",
+  "national_debut": "2014-09-04",
+  "national_last": "2022-12-01",
+  "national_min_age": "22.6",
+  "national_max_age": "30.9",
+  "national_cc": "ES",
+  "current_team_name": "Real Madrid",
+  "translate": "0",
+  "team_id": "2107",
+  "current_category_name": "La Liga",
+  "active_year": "2023",
+  "logo": "primera",
+  "avg_year": "2017",
+  "historical_team": "2107",
+  "historical_category": "1",
+  "category_location": "ES",
+  "career_max_value": "78.100",
+  "player_status": "0",
+  "role_name": "Defensa",
+  "player_avatar": "https://t.resfu.com/img_data/players/medium/74892.jpg?size=180x&lossy=1&v=28",
+  "country_flag": "https://t.resfu.com/media/img/flags/st3/large/es.png?size=100x65c&lossy=1&v=28",
+  "squad_number": "2",
+  "others": [
+   {
+    "key": "player_birth_country",
+    "value": "España",
+    "picture": "https://t.resfu.com/media/img/flags/st3/large/es.png?size=100x65c&lossy=1&v=28",
+    "type": 4
+   },
+   {
+    "key": "player_birth_continent",
+    "value": "Europa"
+   },
+   {
+    "key": "player_birth_region",
+    "value": "Europa del Sur"
+   }
+  ],
+  "career_info": [
+   {
+    "key": "player_info_current_team",
+    "id": "2107",
+    "link": "team",
+    "value": "Real Madrid",
+    "picture": "https://t.resfu.com/img_data/escudos/medium/2107.jpg?size=120x&lossy=1&v=28",
+    "type": 4
+   },
+   {
+    "key": "player_info_current_competition",
+    "id": "1",
+    "year": "2023",
+    "link": "competition",
+    "value": "La Liga",
+    "picture": "https://t.resfu.com/media/img/league_logos/primera.png?size=120x&lossy=1&v=28",
+    "type": 4
+   },
+   {
+    "key": "player_info_last_team",
+    "id": "3668",
+    "link": "team",
+    "value": "B. Leverkusen",
+    "picture": "https://t.resfu.com/img_data/escudos/medium/3668.jpg?size=120x&lossy=1&v=28",
+    "type": 4
+   },
+   {
+    "key": "player_info_last_competition",
+    "id": "8",
+    "link": "competition",
+    "year": "2023",
+    "value": "Bundesliga",
+    "picture": "https://t.resfu.com/media/img/league_logos/bundesliga.png?size=120x&lossy=1&v=28",
+    "type": 4
+   },
+   {
+    "key": "player_info_historical_team",
+    "id": "2107",
+    "link": "team",
+    "value": "Real Madrid",
+    "picture": "https://t.resfu.com/img_data/escudos/medium/2107.jpg?size=120x&lossy=1&v=28",
+    "type": 4
+   },
+   {
+    "key": "player_info_more_numbers",
+    "value": "15, 20, 12, 17, 14"
+   },
+   {
+    "key": "player_info_young_history",
+    "value": "ADCR Lemans (1999-2002) "
+   }
+  ]
+ },
+ "status": {
+  "player_id": "74892",
+  "nick": "Carvajal",
+  "name": "Daniel",
+  "last_name": "Carvajal Ramos",
+  "role": "2",
+  "team_id": "2107",
+  "player_avatar": "https://t.resfu.com/img_data/players/medium/74892.jpg?size=180x&lossy=1&v=28",
+  "suspension": {
+   "suspension_start": "",
+   "suspension_end": "",
+   "suspension_type": "4",
+   "suspension_name": "Sanción disciplinaria",
+   "suspension_start_round": "",
+   "suspension_end_round": "",
+   "league_id": "2018",
+   "category_id": "241",
+   "category_name": "División Belga 2",
+   "logo": "https://t.resfu.com/media/img/league_logos/belgium.png?size=60x&lossy=1&v=28"
+  }
+ },
+ "social_networks": [
+  {
+   "title": "Página web",
+   "site": null,
+   "link": null,
+   "icon": "ic_world_black_of"
+  },
+  {
+   "title": "Instagram",
+   "site": null,
+   "link": "https://instagram.com/",
+   "icon": "ic_social_instagram_on"
+  },
+  {
+   "title": "Facebook",
+   "site": null,
+   "link": "https://facebook.com/",
+   "icon": "ic_social_facebook_on"
+  },
+  {
+   "title": "Twitter",
+   "site": "@DaniCarvajal92",
+   "link": "https://twitter.com/DaniCarvajal92",
+   "icon": "ic_social_twitter_on"
+  }
+ ],
+ "related_news": [
+  {
+   "id": "1231667",
+   "title": "Carvajal destacó la importancia de Amancio para los canteranos",
+   "teaser": "Dani Carvajal, jugador del Real Madrid, acudió a la capilla ardiente de Amancio Amaro, fallecido el martes a los 83 años, para rendirle homenaje y destacó de este que \"era un hombre que defendía los valores de los canteranos\".",
+   "comments": "0",
+   "update_date": "2023-02-22 15:04:27",
+   "user_name": "BeSoccer",
+   "img": "https://t.resfu.com/scripts/tmp_images/agencia-efe_multimedia_55010575865.multimedia.photos.55010575865003.file.jpg?size=640x360t",
+   "img_caption": "Carvajal destacó la importancia de Amancio para los canteranos. EFE",
+   "isFeatured": 1,
+   "typeItem": 1,
+   "date": "2023-02-22 15:04:27",
+   "author": "BeSoccer",
+   "img_real": "https://t.resfu.com/scripts/tmp_images/agencia-efe_multimedia_55010575865.multimedia.photos.55010575865003.file.jpg?size=1024x"
+  },
+  {
+   "id": "1233981",
+   "title": "La posible convocatoria de la Selección Española de Luis de la Fuente",
+   "teaser": "La convocatoria de España se anunciará el 17 de marzo y es una ocasión especial por ser la primera lista del nuevo seleccionados absoluto, Luis de la Fuente. Desde la redacción de BeSoccer os traemos una previsión de lo que puede entrar en ella.",
+   "comments": "21",
+   "update_date": "2023-03-10 12:07:02",
+   "user_name": "BeSoccer",
+   "img": "https://t.resfu.com/media/img_news/agencia-efe_multimedia_55010222532.multimedia.photos.55010222532003.file.jpg?size=640x360t",
+   "img_caption": "La posible convocatoria de la Selección Española de Luis de la Fuente. EFE",
+   "isFeatured": 1,
+   "typeItem": 1,
+   "date": "2023-03-10 12:07:02",
+   "author": "BeSoccer",
+   "img_real": "https://t.resfu.com/media/img_news/agencia-efe_multimedia_55010222532.multimedia.photos.55010222532003.file.jpg?size=1024x"
+  },
+  {
+   "id": "1234195",
+   "title": "Fuerte pique entre Xavi y Dani Carvajal: \"Tonto, que eres un tonto\"",
+   "teaser": "Xavi Hernández y Dani Carvajal tuvieron un enfrentamiento muy picante durante el 'Clásico' en el Bernabéu. El entrenador azulgrana se enfadó mucho con el lateral tras un choque con Alejandro Balde y le llamó \"tonto\" en varias oportunidades.",
+   "comments": "8",
+   "update_date": "2023-03-03 12:03:05",
+   "user_name": "BeSoccer",
+   "img": "https://t.resfu.com/media/img_news/captura-de-pantalla-del-enfrentamiento-entre-xavi-hernandez-y-dani-carvajal--captura-movistarplus.jpg?size=640x360t",
+   "img_caption": "Xavi Hernández se enfadó con Dani Carvajal en varias ocasiones. Captura/MovistarPlus",
+   "isFeatured": 1,
+   "typeItem": 1,
+   "date": "2023-03-03 12:03:05",
+   "author": "BeSoccer",
+   "img_real": "https://t.resfu.com/media/img_news/captura-de-pantalla-del-enfrentamiento-entre-xavi-hernandez-y-dani-carvajal--captura-movistarplus.jpg?size=1024x"
+  }
+ ],
+ "last_match": {
+  "match": {
+   "id": "49599",
+   "year": "2023",
+   "round": "25",
+   "local": "Real Madrid",
+   "visitor": "Espanyol",
+   "league_id": "67669",
+   "dteam1": "2107",
+   "dteam2": "998",
+   "competition_name": "La Liga",
+   "local_shield": "https://t.resfu.com/img_data/escudos/medium/2107.jpg?size=120x&lossy=1&v=28",
+   "visitor_shield": "https://t.resfu.com/img_data/escudos/medium/998.jpg?size=120x&lossy=1&v=28",
+   "schedule": "2023-03-11 14:00:00",
+   "result": "3-1",
+   "local_goals": "3",
+   "visitor_goals": "1"
+  },
+  "timeline": {
+   "events": [
+    {
+     "action_type": "5",
+     "minute": "87",
+     "action": "T. Amarilla"
+    }
+   ],
+   "minutes_played": "90",
+   "minute_in": 0,
+   "minute_out": "90",
+   "minutes_total": "90"
+  },
+  "stats": [
+   {
+    "key": "cards",
+    "value1": 1,
+    "separator": "",
+    "value2": "",
+    "color1": "#51a331",
+    "color2": "#000000"
+   }
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+@import 'tailwindcss';
+
+/* Dark mode is driven by <html data-theme="dark|light"> (set by public/theme-init.js and the theme toggle). */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/*
+ * Design tokens. Chart and legend colours come from the validated reference palette
+ * (dataviz skill): categorical slots in fixed order, separate light and dark steps.
+ */
+:root {
+  color-scheme: light;
+  --page: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #f2f4f7;
+  --surface-3: #e9ecf1;
+  --line: rgba(11, 11, 11, 0.1);
+  --ink: #191919;
+  --muted: #5f6368;
+  --accent: #0a7d3b;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(10, 125, 59, 0.1);
+  --live: #c42b2c;
+  --live-soft: rgba(220, 60, 61, 0.1);
+  --win: #15803d;
+  --draw: #6b7280;
+  --loss: #c53030;
+  --focus: #257de0;
+
+  /* chart chrome */
+  --grid: #e7e7e7;
+  --axis: #c2c2c2;
+
+  /* categorical slots (light) */
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --series-4: #f2a600;
+  --series-5: #ee7fac;
+  --series-6: #6a4ce2;
+  --series-critical: #ec4647;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --page: #0b0b0b;
+  --surface: #191919;
+  --surface-2: #222222;
+  --surface-3: #2c2c2c;
+  --line: rgba(255, 255, 255, 0.1);
+  --ink: #efefef;
+  --muted: #a3a3a3;
+  --accent: #3ccf73;
+  --accent-ink: #0b0b0b;
+  --accent-soft: rgba(60, 207, 115, 0.12);
+  --live: #f06a6b;
+  --live-soft: rgba(240, 106, 107, 0.14);
+  --win: #22a04b;
+  --draw: #6b7280;
+  --loss: #d64545;
+  --focus: #6aabf1;
+
+  --grid: #303030;
+  --axis: #474747;
+
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+  --series-4: #d28e05;
+  --series-5: #e24d8b;
+  --series-6: #9887ef;
+  --series-critical: #eb6263;
+}
+
+@theme inline {
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-live: var(--live);
+  --color-live-soft: var(--live-soft);
+  --color-win: var(--win);
+  --color-draw: var(--draw);
+  --color-loss: var(--loss);
+  --color-series-1: var(--series-1);
+}
+
+@layer base {
+  html {
+    background: var(--page);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    min-height: 100dvh;
+  }
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  ::selection {
+    background: var(--accent-soft);
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes live-pulse {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--live) 55%, transparent);
+  }
+  70% {
+    box-shadow: 0 0 0 6px transparent;
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+.live-dot {
+  animation: live-pulse 1.8s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-dot {
+    animation: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

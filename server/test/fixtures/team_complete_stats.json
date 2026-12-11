@@ -1,0 +1,386 @@
+{
+ "league": {
+  "leagues": [
+   {
+    "id": "1",
+    "name": "Primera División",
+    "logo": "primera",
+    "year": "2023",
+    "league_id": "67669",
+    "team_id": "6514932",
+    "current_round": "26",
+    "categoryId": "1",
+    "official": "1",
+    "troncal": "1",
+    "tables": "1",
+    "teamId": "486",
+    "table_suffix": null,
+    "shield": "https://t.resfu.com/media/img/league_logos/primera.png?size=120x&lossy=1&v=28",
+    "stats_g": [],
+    "stats": {
+     "pt": 38,
+     "pj": 25,
+     "pv": 12,
+     "pe": 6,
+     "pd": 7,
+     "lv": 6,
+     "le": 3,
+     "ld": 3,
+     "vv": 6,
+     "ve": 3,
+     "vd": 4,
+     "psj": 13,
+     "pjl": 12,
+     "pjv": 13,
+     "%v": 48,
+     "%e": 24,
+     "%d": 28
+    }
+   },
+   {
+    "id": "129",
+    "name": "Copa del Rey",
+    "logo": "copa_del_rey",
+    "year": "2023",
+    "league_id": "69563",
+    "team_id": "6545742",
+    "current_round": "7",
+    "categoryId": "129",
+    "official": "1",
+    "troncal": "0",
+    "tables": "0",
+    "teamId": "486",
+    "table_suffix": null,
+    "shield": "https://t.resfu.com/media/img/league_logos/copa_del_rey.png?size=120x&lossy=1&v=28",
+    "stats": {
+     "pt": 2,
+     "pj": 2,
+     "pv": 1,
+     "pe": 1,
+     "pd": 0,
+     "lv": 0,
+     "le": 1,
+     "ld": 0,
+     "vv": 1,
+     "ve": 0,
+     "vd": 0,
+     "psj": 0,
+     "pjl": 1,
+     "pjv": 1,
+     "%v": 50,
+     "%e": 50,
+     "%d": 0
+    }
+   },
+   {
+    "id": "117",
+    "name": "Europa League",
+    "logo": "eleague",
+    "year": "2023",
+    "league_id": "70409",
+    "team_id": "6559208",
+    "current_round": "2",
+    "categoryId": "117",
+    "official": "1",
+    "troncal": "0",
+    "tables": "0",
+    "teamId": "486",
+    "table_suffix": "",
+    "shield": "https://t.resfu.com/media/img/league_logos/eleague.png?size=120x&lossy=1&v=28",
+    "stats": {
+     "pt": 8,
+     "pj": 7,
+     "pv": 5,
+     "pe": 1,
+     "pd": 1,
+     "lv": 2,
+     "le": 1,
+     "ld": 0,
+     "vv": 3,
+     "ve": 0,
+     "vd": 1,
+     "psj": 1,
+     "pjl": 3,
+     "pjv": 4,
+     "%v": 71,
+     "%e": 14,
+     "%d": 14
+    }
+   },
+   {
+    "id": "132",
+    "name": "Supercopa de España",
+    "logo": "supercopa_espana",
+    "year": "2023",
+    "league_id": "67728",
+    "team_id": "6515973",
+    "current_round": "2",
+    "categoryId": "132",
+    "official": "1",
+    "troncal": "0",
+    "tables": "0",
+    "teamId": "486",
+    "table_suffix": "",
+    "shield": "https://t.resfu.com/media/img/league_logos/supercopa_espana.png?size=120x&lossy=1&v=28",
+    "stats": {
+     "pt": 1,
+     "pj": 1,
+     "pv": 0,
+     "pe": 1,
+     "pd": 0,
+     "lv": 0,
+     "le": 1,
+     "ld": 0,
+     "vv": 0,
+     "ve": 0,
+     "vd": 0,
+     "psj": 0,
+     "pjl": 1,
+     "pjv": 0,
+     "%v": 0,
+     "%e": 100,
+     "%d": 0
+    }
+   },
+   {
+    "id": "153",
+    "name": "Partidos Amistosos",
+    "logo": "amistoso",
+    "year": "2023",
+    "league_id": "67320",
+    "team_id": "6515320",
+    "current_round": "226",
+    "categoryId": "153",
+    "official": "0",
+    "troncal": "0",
+    "tables": "0",
+    "teamId": "486",
+    "table_suffix": null,
+    "shield": "https://t.resfu.com/media/img/league_logos/amistoso.png?size=120x&lossy=1&v=28",
+    "stats": {
+     "pt": 13,
+     "pj": 12,
+     "pv": 2,
+     "pe": 4,
+     "pd": 6,
+     "lv": 2,
+     "le": 3,
+     "ld": 1,
+     "vv": 0,
+     "ve": 1,
+     "vd": 5,
+     "psj": 1,
+     "pjl": 6,
+     "pjv": 6,
+     "%v": 17,
+     "%e": 33,
+     "%d": 50
+    }
+   }
+  ],
+  "goals": {
+   "10": 4,
+   "20": 4,
+   "30": 3,
+   "40": 6,
+   "50": 6,
+   "60": 4,
+   "70": 4,
+   "80": 8,
+   "90": 3,
+   "total": 42
+  },
+  "tables": [
+   {
+    "diff": "103",
+    "round": "1",
+    "points": "3",
+    "teamId": "486",
+    "position": 2
+   },
+   {
+    "diff": "104",
+    "round": "2",
+    "points": "6",
+    "teamId": "486",
+    "position": 3
+   },
+   {
+    "diff": "105",
+    "round": "3",
+    "points": "9",
+    "teamId": "486",
+    "position": 1
+   },
+   {
+    "diff": "104",
+    "round": "4",
+    "points": "9",
+    "teamId": "486",
+    "position": 5
+   },
+   {
+    "diff": "105",
+    "round": "5",
+    "points": "12",
+    "teamId": "486",
+    "position": 4
+   },
+   {
+    "diff": "106",
+    "round": "6",
+    "points": "15",
+    "teamId": "486",
+    "position": 3
+   },
+   {
+    "diff": "105",
+    "round": "7",
+    "points": "15",
+    "teamId": "486",
+    "position": 4
+   },
+   {
+    "diff": "105",
+    "round": "8",
+    "points": "16",
+    "teamId": "486",
+    "position": 5
+   },
+   {
+    "diff": "107",
+    "round": "9",
+    "points": "19",
+    "teamId": "486",
+    "position": 4
+   },
+   {
+    "diff": "107",
+    "round": "10",
+    "points": "20",
+    "teamId": "486",
+    "position": 4
+   },
+   {
+    "diff": "106",
+    "round": "11",
+    "points": "20",
+    "teamId": "486",
+    "position": 5
+   },
+   {
+    "diff": "108",
+    "round": "12",
+    "points": "23",
+    "teamId": "486",
+    "position": 4
+   },
+   {
+    "diff": "108",
+    "round": "13",
+    "points": "24",
+    "teamId": "486",
+    "position": 4
+   },
+   {
+    "diff": "105",
+    "round": "14",
+    "points": "24",
+    "teamId": "486",
+    "position": 6
+   },
+   {
+    "diff": "105",
+    "round": "15",
+    "points": "25",
+    "teamId": "486",
+    "position": 5
+   },
+   {
+    "diff": "106",
+    "round": "16",
+    "points": "28",
+    "teamId": "486",
+    "position": 4
+   },
+   {
+    "diff": "105",
+    "round": "17",
+    "points": "28",
+    "teamId": "486",
+    "position": 6
+   },
+   {
+    "diff": "104",
+    "round": "18",
+    "points": "28",
+    "teamId": "486",
+    "position": 7
+   },
+   {
+    "diff": "105",
+    "round": "19",
+    "points": "31",
+    "teamId": "486",
+    "position": 5
+   },
+   {
+    "diff": "104",
+    "round": "20",
+    "points": "31",
+    "teamId": "486",
+    "position": 6
+   },
+   {
+    "diff": "105",
+    "round": "21",
+    "points": "34",
+    "teamId": "486",
+    "position": 5
+   },
+   {
+    "diff": "106",
+    "round": "22",
+    "points": "37",
+    "teamId": "486",
+    "position": 5
+   },
+   {
+    "diff": "107",
+    "round": "23",
+    "points": "40",
+    "teamId": "486",
+    "position": 5
+   },
+   {
+    "diff": "107",
+    "round": "24",
+    "points": "41",
+    "teamId": "486",
+    "position": 5
+   },
+   {
+    "diff": "107",
+    "round": "25",
+    "points": "42",
+    "teamId": "486",
+    "position": 5
+   },
+   {
+    "diff": "107",
+    "round": "26",
+    "points": "42",
+    "teamId": "486",
+    "position": 5
+   }
+  ],
+  "stats_body": {
+   "height_t": "181.2353",
+   "height_l": "181.4574",
+   "weight_t": "74.3125",
+   "weight_l": "74.0732",
+   "age_t": "27.4118",
+   "age_l": "26.0422"
+  }
+ }
+}
