@@ -4,6 +4,7 @@ import type {
   LiveCount,
   Leaders,
   Match,
+  MatchDetail,
   MatchesResponse,
   PlayerProfile,
   SquadPlayer,
@@ -16,6 +17,7 @@ import type {
 import { keepPreviousData, QueryClient, useQuery } from '@tanstack/react-query';
 import { apiGet, isPermanentError } from './api';
 import { todayKey } from './format';
+import { matchRefetchMs } from './match';
 
 const MINUTE = 60_000;
 
@@ -54,6 +56,17 @@ export function useLiveMatches() {
     queryFn: ({ signal }) => apiGet<MatchesResponse>('/matches', { live: 1 }, signal),
     staleTime: 30_000,
     refetchInterval: MINUTE,
+  });
+}
+
+/** One match with its timeline and line-ups; refresh rate follows the match state (see `matchRefetchMs`). */
+export function useMatch(id: string | undefined, year?: string) {
+  return useQuery({
+    queryKey: ['match', id, year],
+    queryFn: ({ signal }) => apiGet<MatchDetail>(`/matches/${id}`, { year }, signal),
+    enabled: Boolean(id),
+    staleTime: 30_000,
+    refetchInterval: (query) => matchRefetchMs(query.state.data),
   });
 }
 

@@ -7,6 +7,7 @@ import { SkeletonRows } from './components/ui/Skeleton';
 const OverviewPage = lazy(() => import('./pages/OverviewPage'));
 const LivePage = lazy(() => import('./pages/LivePage'));
 const FixturesPage = lazy(() => import('./pages/FixturesPage'));
+const MatchDetailPage = lazy(() => import('./pages/MatchDetailPage'));
 const LeaguesPage = lazy(() => import('./pages/LeaguesPage'));
 const TeamsPage = lazy(() => import('./pages/TeamsPage'));
 const TeamDetailPage = lazy(() => import('./pages/TeamDetailPage'));
@@ -25,6 +26,7 @@ export function App() {
             <Route path="/" element={<OverviewPage />} />
             <Route path="/live" element={<LivePage />} />
             <Route path="/fixtures" element={<FixturesPage />} />
+            <Route path="/matches/:id" element={<MatchDetailPage />} />
             <Route path="/leagues" element={<LeaguesPage />} />
             <Route path="/leagues/:id" element={<LeaguesPage />} />
             <Route path="/teams" element={<TeamsPage />} />

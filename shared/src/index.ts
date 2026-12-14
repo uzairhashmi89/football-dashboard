@@ -100,6 +100,52 @@ export interface MatchesResponse {
   matches: Match[];
 }
 
+/** Match events the dashboard shows (other upstream action codes are dropped). */
+export type MatchEventKind =
+  | 'goal'
+  | 'penalty_goal'
+  | 'own_goal'
+  | 'penalty_missed'
+  | 'yellow_card'
+  | 'second_yellow'
+  | 'red_card'
+  | 'sub_in'
+  | 'sub_out';
+
+export interface MatchEvent {
+  id: string;
+  /** Match minute as reported upstream (e.g. 91 for stoppage time). */
+  minute: number | null;
+  /** 1 = first half, 2 = second half, 3/4 = extra time. */
+  period: number | null;
+  kind: MatchEventKind;
+  side: 'home' | 'away';
+  player: { id: string | null; name: string; image: string | null };
+}
+
+export interface LineupPlayer {
+  id: string | null;
+  name: string;
+  number: string | null;
+  role: PlayerRole | null;
+  image: string | null;
+  goals: number;
+  yellows: number;
+  reds: number;
+}
+
+/**
+ * One match with its timeline and line-ups (`req=match`). Lower leagues often
+ * get their events only after full time, so `events` can be empty while live.
+ */
+export interface MatchDetail extends Match {
+  referee: string | null;
+  coaches: { home: string | null; away: string | null };
+  events: MatchEvent[];
+  /** Starting XIs; null when the line-ups have not been published. */
+  lineups: { home: LineupPlayer[]; away: LineupPlayer[] } | null;
+}
+
 export interface LiveCount {
   total: number;
 }

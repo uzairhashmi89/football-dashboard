@@ -32,6 +32,7 @@ export const ENDPOINTS = {
   team_info: { ttlSeconds: 300, level: 2, acceptsTz: false, acceptsLang: true },
   team_squad: { ttlSeconds: 600, level: 2, acceptsTz: false, acceptsLang: false }, // cache not documented
   matches_team: { ttlSeconds: 3600, level: 2, acceptsTz: true, acceptsLang: true },
+  match: { ttlSeconds: 30, level: 2, acceptsTz: true, acceptsLang: true },
   // Level 3
   team_complete_stats: { ttlSeconds: 1800, level: 3, acceptsTz: false, acceptsLang: false },
   player: { ttlSeconds: 600, level: 3, acceptsTz: true, acceptsLang: true },

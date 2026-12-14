@@ -53,8 +53,9 @@ used as test fixtures are in `server/test/fixtures/`.
 | `team_info` | Team info: coach, table excerpt, league-position progression, recent form | ✅ 300 s |
 | `team_squad` | Squad with per-player season stats | ✅ (cache not documented; 600 s used) |
 | `matches_team` | A team's matches, grouped by competition | ✅ 3600 s |
+| `match` | Match detail: score, events (goals, cards, subs), line-ups, referee, coaches | ✅ 30 s |
 | `league_stats` | Competition leaders: goals, assists, yellow and red cards | ✅ 300 s |
-| `live`, `match`, `match_lineups` | Live commentary, match detail, line-ups | – |
+| `live`, `match_lineups` | Live commentary, line-ups (`match` already includes the line-ups) | – |
 | `matchs_month`, `agenda`, `live_results_today`, `matchsday_watch`, `tv_channel_matches` | Other match listings | – |
 | `transfer_market`, `player_transfers_history`, `competition_summary`, `competition_referees`, `crosses`, `quiniela`, `quinigol`, `get_teams`, `team_competitions`, `team_players`, `get_players_club` | Transfers, summaries, referees, knockout pairings, Spanish pools, lookups | – |
 
@@ -72,7 +73,7 @@ used as test fixtures are in `server/test/fixtures/`.
 
 | Requirement | Endpoints |
 |---|---|
-| Live scores | `matchsday&play=1` (list), `live_matches` (count); `live`/`match` for detail (not used) |
+| Live scores | `matchsday&play=1` (list), `live_matches` (count), `match` (events and line-ups of one match) |
 | Upcoming fixtures | `matchsday&date=` (by day), `matchs` (by round), `matches_team` (by team) |
 | Match results | Same as fixtures, with status `1` (finished) |
 | League standings | `tables` (+ `competition_info` for phases, `seasons` for past seasons) |
@@ -97,6 +98,26 @@ used as test fixtures are in `server/test/fixtures/`.
 | Language | Some text stays Spanish whatever `lang` is: competition status ("Jornada 26/38"), role names, club history | The client writes its own labels and relative times |
 | Images | Hotlinked from `*.resfu.com` (club websites in `team`/`team_info` use `http:`) | Image URLs forced to `https:` as a precaution, allowed by the CSP, with an initials fallback if the image fails |
 | Deprecated fields | Many fields are marked DEPRECATED in the docs | Not used |
+
+## Match events: when they arrive (verified live)
+
+`match` returns `events` grouped as `goals`, `cards`, `changes` (subs) and `others`. Each event has an
+`action_type` code (the `ic` codes documented under `live`), `minute`, `period` (half), `team`
+(`local`/`visitor`) and `created_at`, a timestamp with no time zone. The dashboard keeps goals, penalties,
+own goals, missed penalties, cards and subs, and drops the other codes.
+
+Checked on five Tercera Federación group 5 matches (round 15, 12–13 Dec 2026):
+
+- **Cards and substitutions** were added in one batch **30–90 minutes after full time**: every one of
+  these events in a match has the same `created_at`.
+- **Goals** sometimes arrive during the match, 30–50 minutes late (Atlètic Lleida–Tona, Badalona–Grama),
+  and sometimes only with the post-match batch (L'Hospitalet–Vilassar).
+- **No live commentary**: `hasComments` is false for every match checked, so `live` has nothing for this
+  league.
+
+So while a lower-league match is live, the score and minute are often the only live data. The match page
+says so, and keeps refreshing for 4 hours after kick-off so the batch shows up without a reload.
+`info_minute_match` gives the real start and end time of each half in UTC.
 
 ## Time zones
 
@@ -133,7 +154,7 @@ fixtures together.
 
 ## Not built yet (possible next steps)
 
-- Match detail page (`match`, `match_lineups`, `live` commentary).
+- Live commentary (`live`); not available for the leagues in the current plan.
 - Player injuries, transfers and career (`player_injuries`, `player_transfers_history`,
   `player_trajectory`).
 - Knockout brackets (`competition_playoffs`, `crosses`).

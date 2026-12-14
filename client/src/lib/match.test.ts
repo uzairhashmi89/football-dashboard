@@ -1,8 +1,8 @@
-import type { Match } from '@fd/shared';
+import type { Match, MatchEvent } from '@fd/shared';
 import { describe, expect, it } from 'vitest';
 import { legendColors } from '../components/standings/legendColors';
 import { addDays, seasonLabel } from './format';
-import { byImportance, groupByCompetition, isLive, statusText } from './match';
+import { byImportance, groupByCompetition, isLive, matchPath, matchRefetchMs, minuteLabel, statusText, timelineItems } from './match';
 
 const match = (over: Partial<Match> = {}): Match => ({
   id: '1',
@@ -69,5 +69,60 @@ describe('legend colours', () => {
     expect(colors.get(1)).toBe('var(--series-1)');
     expect(colors.get(2)).toBe('var(--series-2)');
     expect(colors.get(5)).toBe('var(--series-critical)');
+  });
+});
+
+describe('match detail helpers', () => {
+  const ev = (id: string, kind: MatchEvent['kind'], minute: number, side: MatchEvent['side'] = 'home', period: number | null = 2): MatchEvent => ({
+    id,
+    kind,
+    minute,
+    period,
+    side,
+    player: { id, name: `P${id}`, image: null },
+  });
+
+  it('groups substitutions by team and minute without pairing them', () => {
+    const items = timelineItems([
+      ev('1', 'goal', 50, 'away'),
+      ev('2', 'sub_in', 72),
+      ev('3', 'yellow_card', 72, 'away'),
+      ev('4', 'sub_in', 72),
+      ev('5', 'sub_out', 72),
+      ev('6', 'sub_out', 72, 'away'),
+      ev('7', 'sub_out', 72),
+    ]);
+    expect(items.map((i) => i.type)).toEqual(['event', 'subs', 'event', 'subs']);
+    const home = items[1]!;
+    expect(home.type === 'subs' && [home.on.map((p) => p.name), home.off.map((p) => p.name)]).toEqual([
+      ['P2', 'P4'],
+      ['P5', 'P7'],
+    ]);
+    expect(timelineItems([])).toEqual([]);
+  });
+
+  it('labels minutes with stoppage time when the half is known', () => {
+    expect(minuteLabel(23, 1)).toBe("23'");
+    expect(minuteLabel(47, 1)).toBe("45+2'");
+    expect(minuteLabel(94, 2)).toBe("90+4'");
+    expect(minuteLabel(94, null)).toBe("94'");
+    expect(minuteLabel(null, 1)).toBe('');
+  });
+
+  it('refreshes live matches fast and recently finished ones for a while', () => {
+    const kickoff = '2026-12-13T11:30:00.000Z';
+    const at = (h: number) => Date.parse(kickoff) + h * 3_600_000;
+    expect(matchRefetchMs(match({ status: 'live', kickoff }), at(0.5))).toBe(30_000);
+    expect(matchRefetchMs(match({ status: 'finished', kickoff }), at(2.5))).toBe(120_000);
+    expect(matchRefetchMs(match({ status: 'finished', kickoff }), at(5))).toBe(false);
+    expect(matchRefetchMs(match({ status: 'scheduled', kickoff }), at(-1))).toBe(60_000);
+    expect(matchRefetchMs(match({ status: 'scheduled', kickoff }), at(-24))).toBe(false);
+    expect(matchRefetchMs(match({ status: 'postponed', kickoff }), at(0))).toBe(false);
+    expect(matchRefetchMs(undefined)).toBe(false);
+  });
+
+  it('builds the match link with the season', () => {
+    expect(matchPath({ id: '55682', year: '2027' })).toBe('/matches/55682?year=2027');
+    expect(matchPath({ id: '55682', year: null })).toBe('/matches/55682');
   });
 });

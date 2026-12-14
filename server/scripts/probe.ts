@@ -112,7 +112,9 @@ console.log('');
 await probe('competition_info', { competitions: compId }, ['competitions']);
 await probe('seasons', { id: compId }, ['seasons']);
 await probe('tables', { league: compId }, ['table']);
-await probe('matchs', { league: compId, lang }, ['match']);
+const round = await probe('matchs', { league: compId, lang }, ['match']);
+const sampleMatch = asArray((round as Record<string, Json> | undefined)?.match)[0];
+if (sampleMatch) await probe('match', { id: field(sampleMatch, 'id'), year: field(sampleMatch, 'year'), lang }, ['events']);
 const teams = await probe('teams', { league: compId }, ['team']);
 await probe('league_stats', { league: compId }, ['stats']);
 

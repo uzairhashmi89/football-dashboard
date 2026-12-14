@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { competitionDetail, competitionsFromCategories } from '../src/normalize/competitions.js';
+import { matchDetailFrom, matchEvents, matchLineups } from '../src/normalize/matchDetail.js';
 import { liveCount, matchesFromDay, matchesFromLeague, teamMatchesGroups } from '../src/normalize/matches.js';
 import { playerProfileFrom } from '../src/normalize/players.js';
 import { leadersFrom, standingsFrom } from '../src/normalize/standings.js';
@@ -91,6 +92,81 @@ describe('matches', () => {
     expect(matchesFromDay([], MADRID)).toEqual([]);
     expect(matchesFromDay({ matches: null }, MADRID)).toEqual([]);
     expect(matchesFromDay(null, MADRID)).toEqual([]);
+  });
+});
+
+describe('match detail', () => {
+  it('normalises the match part of req=match (documented example)', () => {
+    const m = matchDetailFrom(fixture('match'), MADRID)!;
+    expect(m.id).toBe('49593');
+    expect(m.year).toBe('2023');
+    expect(m.home).toMatchObject({ id: '1236', name: 'Girona', abbr: 'GIR' });
+    expect(m.away).toMatchObject({ id: '369', name: 'Atlético' });
+    expect(m.competition).toMatchObject({ id: '1', leagueId: '67669', name: 'Primera División' });
+    expect(m.kickoff).toBe('2023-03-13T20:00:00.000Z'); // no schedule_utc: 21:00 Madrid
+    expect(m.status).toBe('finished');
+    expect(m.score).toEqual({ home: 0, away: 1 });
+    expect(m.penalties).toBeNull(); // pen1/pen2 = 0/0
+    expect(m.winner).toBe('away');
+    expect(m.referee).toBe('Mario Melero López');
+    expect(m.coaches).toEqual({ home: 'Míchel', away: 'Diego Simeone' });
+  });
+
+  it('flattens goals, cards and subs into one timeline and drops other actions', () => {
+    const { events } = matchDetailFrom(fixture('match'), MADRID)!;
+    // 1 goal + 5 cards + 20 changes; the 3 injuries ("others", code 20) are dropped.
+    expect(events).toHaveLength(26);
+    expect(events.filter((e) => e.kind === 'yellow_card')).toHaveLength(5);
+    expect(events.filter((e) => e.kind === 'sub_in')).toHaveLength(10);
+    expect(events.filter((e) => e.kind === 'sub_out')).toHaveLength(10);
+    expect(events.find((e) => e.kind === 'goal')).toMatchObject({ minute: 91, side: 'away', player: { id: '40603', name: 'Á. Morata' } });
+    const minutes = events.map((e) => e.minute ?? 0);
+    expect(minutes).toEqual([...minutes].sort((a, b) => a - b));
+  });
+
+  it('maps action codes and sides, and orders by half then minute', () => {
+    const ev = (id: string, type: string, minute: string, period: string | undefined, team = 'local') => ({
+      id, action_type: type, minute, period, team, player: `P${id}`, player_id: id,
+    });
+    const events = matchEvents({
+      goals: [ev('1', '2', '47', '2'), ev('2', '6', '30', '1', 'visitor'), ev('3', '13', '10', '1')],
+      cards: [ev('4', '4', '47', '1', 'visitor'), ev('5', '3', '80', '2'), ev('6', '5', '5', '1', 'nobody')],
+      others: [ev('7', '20', '20', '1'), ev('8', '15', '60', '2')],
+    });
+    expect(events.map((e) => [e.id, e.kind, e.side])).toEqual([
+      ['3', 'goal', 'home'],
+      ['2', 'own_goal', 'away'],
+      ['4', 'second_yellow', 'away'], // 45+2 in the first half comes before 47' of the second
+      ['1', 'penalty_goal', 'home'],
+      ['8', 'penalty_missed', 'home'],
+      ['5', 'red_card', 'home'],
+    ]);
+    expect(matchEvents(null)).toEqual([]);
+    expect(matchEvents([])).toEqual([]);
+  });
+
+  it('normalises line-ups in formation order', () => {
+    const { lineups } = matchDetailFrom(fixture('match'), MADRID)!;
+    expect(lineups!.home).toHaveLength(11);
+    expect(lineups!.away).toHaveLength(11);
+    expect(lineups!.home[0]).toEqual({
+      id: '126651',
+      name: 'P. Gazzaniga',
+      number: '13',
+      role: 'GK',
+      image: 'https://t.resfu.com/img_data/players/medium/126651.jpg?size=60x&lossy=1&v=28',
+      goals: 0,
+      yellows: 1,
+      reds: 0,
+    });
+    expect(matchLineups({ local: [], visitor: [] })).toBeNull();
+    expect(matchLineups(null)).toBeNull();
+  });
+
+  it('returns null for responses without a match', () => {
+    expect(matchDetailFrom(null, MADRID)).toBeNull();
+    expect(matchDetailFrom([], MADRID)).toBeNull();
+    expect(matchDetailFrom({}, MADRID)).toBeNull();
   });
 });
 

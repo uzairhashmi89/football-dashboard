@@ -81,6 +81,27 @@ describe('matches route', () => {
     expect(res.body.matches.some((m: { id: string }) => m.id === '46072')).toBe(true);
   });
 
+  it('serves one match with its timeline and line-ups', async () => {
+    const { app, calls } = setup(() => json(fixture('match')));
+    const res = await request(app).get('/api/matches/49593?year=2023&tz=Europe/London');
+    expect(res.status).toBe(200);
+    expect(res.body).toMatchObject({ id: '49593', score: { home: 0, away: 1 } });
+    expect(res.body.events.length).toBeGreaterThan(0);
+    expect(res.body.lineups.home).toHaveLength(11);
+    const url = calls()[0]!;
+    expect(url.searchParams.get('req')).toBe('match');
+    expect(url.searchParams.get('id')).toBe('49593');
+    expect(url.searchParams.get('year')).toBe('2023');
+    expect(url.searchParams.get('tz')).toBe('Europe/London');
+  });
+
+  it('returns 404 when a match does not exist', async () => {
+    const { app } = setup(() => json([]));
+    const res = await request(app).get('/api/matches/1');
+    expect(res.status).toBe(404);
+    expect(res.body.error.code).toBe('NOT_FOUND');
+  });
+
   it('serves live matches with play=1', async () => {
     const { app, calls } = setup(() => json(fixture('matchsday')));
     const res = await request(app).get('/api/matches?live=1');
@@ -98,6 +119,8 @@ describe('validation', () => {
     '/api/matches?competitions=1;drop',
     '/api/matches?tz=Mars/Olympus',
     '/api/teams/abc',
+    '/api/matches/abc',
+    '/api/matches/1?year=1850',
     '/api/competitions/1/matches?round=0',
     '/api/competitions/1/standings?group=../../etc',
   ])('rejects %s with 400', async (path) => {

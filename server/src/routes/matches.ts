@@ -1,9 +1,11 @@
-import type { Match, MatchesResponse } from '@fd/shared';
+import type { Match, MatchDetail, MatchesResponse } from '@fd/shared';
 import { Router } from 'express';
 import type { FetchOptions } from '../besoccer/upstream.js';
+import { notFound } from '../lib/errors.js';
+import { matchDetailFrom } from '../normalize/matchDetail.js';
 import { byKickoff, matchesFromDay } from '../normalize/matches.js';
 import { todayIn, zonedToUtcIso } from '../normalize/time.js';
-import { createContext, params, query, send, UPSTREAM_DEFAULT_TZ, type RequestContext, type RouteDeps } from './context.js';
+import { createContext, params, parse, query, send, UPSTREAM_DEFAULT_TZ, type RequestContext, type RouteDeps } from './context.js';
 
 const PAGE_SIZE = 100;
 const MAX_PAGES = 10;
@@ -99,6 +101,17 @@ export function matchesRouter(deps: RouteDeps): Router {
       .sort(byKickoff);
 
     const body: MatchesResponse = { date, matches };
+    send(res, ctx, body);
+  });
+
+  // One match with its timeline (goals, cards, subs) and line-ups. Cached 30 s upstream.
+  router.get('/matches/:id', async (req, res) => {
+    const id = parse(params.id, req.params.id);
+    const q = query(req, { year: params.year.optional() });
+    const ctx = createContext(deps, req);
+    const raw = await ctx.get('match', { id, year: q.year, tz: ctx.tz, lang: ctx.lang });
+    const body: MatchDetail | null = matchDetailFrom(raw, ctx.tz);
+    if (!body) throw notFound('Match');
     send(res, ctx, body);
   });
 

@@ -1,5 +1,5 @@
 import type { Channel, CompetitionRef, LiveCount, Match, MatchStatus, TeamMatchesGroup, TeamRef } from '@fd/shared';
-import { wallClockToIso } from './time.js';
+import { utcToIso, wallClockToIso } from './time.js';
 import {
   bool,
   goals,
@@ -171,6 +171,37 @@ export function matchFromTeam(m: Raw, competition: CompetitionRef, sourceTz: str
     awayGoals: goals(m.r2) ?? ra,
     pen1: m.penaltis1,
     pen2: m.penaltis2,
+    stadium,
+    channels: m.channels,
+  });
+}
+
+/** The match part of `req=match` (detail). `schedule_utc` is UTC; `schedule` is wall-clock in `sourceTz`. */
+export function matchFromDetail(m: Raw, sourceTz: string): Match {
+  const [rh, ra] = parseResult(m.result);
+  const stadium = isRecord(m.stadium) ? m.stadium.stadium : m.stadium;
+  const infoMinute = isRecord(m.info_minute) ? m.info_minute.minute : null;
+  return build({
+    id: m.id,
+    year: m.year,
+    round: m.round,
+    competition: {
+      id: str(m.category_id ?? m.categoryId),
+      leagueId: str(m.league_id),
+      name: competitionName(m.league, m.extraName),
+      logo: img(m.competition_logo),
+      flag: null,
+    },
+    kickoff: utcToIso(m.schedule_utc) ?? wallClockToIso(m.schedule ?? m.date, sourceTz, m.hour, m.minute),
+    noHour: m.no_hour,
+    status: m.status,
+    liveMinute: str(m.live_minute) ?? infoMinute,
+    home: team(m.datateam1, m.local, m.local_abbr, m.local_shield),
+    away: team(m.datateam2, m.visitor, m.visitor_abbr, m.visitor_shield),
+    homeGoals: goals(m.local_goals) ?? rh,
+    awayGoals: goals(m.visitor_goals) ?? ra,
+    pen1: m.pen1,
+    pen2: m.pen2,
     stadium,
     channels: m.channels,
   });
