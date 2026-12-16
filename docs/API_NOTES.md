@@ -108,10 +108,15 @@ own goals, missed penalties, cards and subs, and drops the other codes.
 
 Checked on five Tercera Federación group 5 matches (round 15, 12–13 Dec 2026):
 
-- **Cards and substitutions** were added in one batch **30–90 minutes after full time**: every one of
-  these events in a match has the same `created_at`.
-- **Goals** sometimes arrive during the match, 30–50 minutes late (Atlètic Lleida–Tona, Badalona–Grama),
-  and sometimes only with the post-match batch (L'Hospitalet–Vilassar).
+- **Cards and substitutions** carry one shared `created_at` per match, later than full time. The delay
+  was about 15–55 minutes if `created_at` is Madrid time, or 75–115 minutes if it is UTC. Which one is
+  **unverified**, so the dashboard only says "usually within two hours of full time".
+- **Goals** sometimes have an earlier `created_at`, from during the match but well after the goal
+  (Atlètic Lleida–Tona, Badalona–Grama: 30–50 minutes late in Madrid time, 90–110 in UTC), and
+  sometimes only the post-match one (L'Hospitalet–Vilassar).
+- **Not proven:** that nothing was available during play. The post-match batch may replace earlier
+  entries: the dashboard showed L'Hospitalet–Vilassar at 0–1 in the 40th minute, but `match` lists the
+  goal at 50'. Querying `match` during a live game would settle this and the time zone.
 - **No live commentary**: `hasComments` is false for every match checked, so `live` has nothing for this
   league.
 

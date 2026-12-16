@@ -86,8 +86,8 @@ const MINUTE_MS = 60_000;
 
 /**
  * How often an open match page refreshes. Live: every 30 s (the API caches match
- * detail for 30 s). Lower leagues often publish cards and substitutions 30–90 min
- * after full time, so a finished match keeps refreshing for a while after kick-off.
+ * detail for 30 s). Lower leagues often publish cards and substitutions up to two
+ * hours after full time, so a finished match keeps refreshing for a while after kick-off.
  * A match about to start is refreshed so the page flips to live by itself.
  */
 export function matchRefetchMs(m: Pick<Match, 'status' | 'kickoff'> | undefined, now = Date.now()): number | false {

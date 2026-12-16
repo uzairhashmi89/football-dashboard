@@ -230,7 +230,7 @@ function Timeline({ match: m, polling }: { match: MatchDetail; polling: boolean 
             compact
             icon={History}
             title="No events published yet"
-            description="The data provider hasn't published goals, cards or substitutions for this match yet. In lower leagues they are often added 30–90 minutes after full time. This page checks for them automatically."
+            description="The data provider hasn't published goals, cards or substitutions for this match yet. In lower leagues they are often added only after the match, usually within two hours of full time. This page checks for them automatically."
           />
         ) : (
           <EmptyState compact icon={History} title="No events available" description="The data provider has no goals, cards or substitutions for this match." />
